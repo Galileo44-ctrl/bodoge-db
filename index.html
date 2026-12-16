@@ -24,8 +24,9 @@ h1{font-size:1.5rem;line-height:1.4}
 .stat-check[aria-pressed="true"]{background:var(--amber-ink);color:var(--amber-bg)}
 .check-note{background:var(--amber-bg);border:1px solid var(--amber-line);border-radius:12px;padding:12px 14px;margin:12px 0}
 .badge{display:inline-block;border-radius:999px;padding:1px 10px;font-size:.8rem;background:var(--amber-bg);color:var(--amber-ink);border:1px solid var(--amber-line)}
-.toolbar{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5}
-.toolbar-row{display:flex;gap:8px}
+.toolbar{padding:10px 0}
+.toolbar-row{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5;display:flex;gap:8px}
+#count{margin:6px 0}
 .toolbar input[type="search"]{flex:1;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1rem}
 .toolbar button{padding:10px 16px;border-radius:10px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);cursor:pointer}
 #filterpanel{display:flex;flex-wrap:wrap;gap:10px;padding:10px 0}
@@ -37,7 +38,7 @@ h1{font-size:1.5rem;line-height:1.4}
 .card .orig{color:var(--muted);font-weight:normal;font-size:.9rem}
 .card dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:8px 0;font-size:.92rem}
 .card dt{color:var(--muted)}
-.card img{max-width:100%;height:auto;border-radius:8px}
+.card img{max-width:min(100%,420px);height:auto;border-radius:8px;display:block}
 .imglabel{font-size:.8rem;color:var(--muted);margin-top:8px}
 .desc{font-size:.95rem}
 .src{font-size:.85rem}
