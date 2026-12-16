@@ -39,6 +39,13 @@ h1{font-size:1.5rem;line-height:1.4}
 .card dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:8px 0;font-size:.92rem}
 .card dt{color:var(--muted)}
 .card img{max-width:min(100%,420px);height:auto;border-radius:8px;display:block}
+@media (min-width:720px){
+ .card{display:grid;grid-template-columns:300px 1fr;gap:18px;align-items:start}
+ .card>img{width:100%;max-width:300px}
+ .card.noimg{grid-template-columns:1fr}
+ .card-body{min-width:0}
+ .card-body h3{margin-top:0}
+}
 .imglabel{font-size:.8rem;color:var(--muted);margin-top:8px}
 .desc{font-size:.95rem}
 .src{font-size:.85rem}
@@ -144,15 +151,15 @@ function card(g){
     ["出版元", g.publisher], ["人数", g.players], ["プレイ時間", g.playTime],
     ["ジャンル", (g.genres||[]).join("、")], ["デザイナー", g.designer || "未確認"]
   ].filter(r=>r[1]);
-  return '<article class="card">'
+  return '<article class="card'+(g.boxImageSourceUrl ? "" : " noimg")+'">'
     + (g.boxImageSourceUrl ? '<img loading="lazy" src="'+esc(g.boxImageSourceUrl)+'" alt="'+esc(g.title)+' の箱絵" onerror="this.remove()">' : "")
-    + '<h3>'+esc(g.title)+(g.originalTitle && g.originalTitle!==g.title ? ' <span class="orig">'+esc(g.originalTitle)+'</span>' : "")
+    + '<div class="card-body"><h3>'+esc(g.title)+(g.originalTitle && g.originalTitle!==g.title ? ' <span class="orig">'+esc(g.originalTitle)+'</span>' : "")
     + (g.needsCheck ? ' <span class="badge">要確認</span>' : "") + '</h3>'
     + '<dl>' + rows.map(r=>'<dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd>').join("") + '</dl>'
     + (g.description ? '<p class="desc">'+esc(g.description)+'</p>' : "")
-    + (g.componentImageSourceUrl ? '<div class="imglabel">コンポーネント</div><img loading="lazy" src="'+esc(g.componentImageSourceUrl)+'" alt="'+esc(g.title)+' のコンポーネント" onerror="this.parentNode.remove()">' : "")
+    + (g.componentImageSourceUrl ? '<div class="comp"><div class="imglabel">コンポーネント</div><img loading="lazy" src="'+esc(g.componentImageSourceUrl)+'" alt="'+esc(g.title)+' のコンポーネント" onerror="this.parentNode.remove()"></div>' : "")
     + (g.sourceUrl ? '<p class="src">情報源：<a href="'+esc(g.sourceUrl)+'" rel="noopener" target="_blank">'+esc(g.sourceName||g.sourceUrl)+'</a></p>' : "")
-    + '</article>';
+    + '</div></article>';
 }
 
 const REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
