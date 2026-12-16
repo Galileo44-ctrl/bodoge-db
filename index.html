@@ -39,7 +39,11 @@ h1{font-size:1.5rem;line-height:1.4}
 .card dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:8px 0;font-size:.92rem}
 .card dt{color:var(--muted)}
 .card img{max-width:min(100%,420px);height:auto;border-radius:8px;display:block}
-.card-media img{width:100%}
+.card-media img{width:100%;cursor:zoom-in}
+#lightbox{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;flex-direction:column;z-index:50;padding:20px;box-sizing:border-box}
+#lightbox.open{display:flex}
+#lightbox img{max-width:100%;max-height:88vh;border-radius:8px}
+#lightbox .cap{color:#fff;margin-top:10px;font-size:.95rem}
 @media (min-width:720px){
  .card{display:grid;grid-template-columns:300px 1fr;gap:18px;align-items:start}
  .card-media img{max-width:300px}
@@ -256,6 +260,22 @@ $("#reset").addEventListener("click", ()=>{
   });
 })();
 apply();
+// 画像クリックで拡大表示（ライトボックス）
+const lb = document.createElement("div");
+lb.id = "lightbox";
+lb.innerHTML = '<img alt=""><div class="cap"></div>';
+document.body.appendChild(lb);
+document.addEventListener("click", e => {
+  const img = e.target.closest(".card-media img");
+  if (img) {
+    lb.querySelector("img").src = img.src;
+    lb.querySelector(".cap").textContent = img.alt;
+    lb.classList.add("open");
+  } else if (e.target === lb || e.target.closest("#lightbox")) {
+    lb.classList.remove("open");
+  }
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape") lb.classList.remove("open"); });
 </script>
 </main>
 </body>
