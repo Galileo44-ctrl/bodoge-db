@@ -1,0 +1,37 @@
+# ボードゲーム新作データベース
+
+> 国内外のボードゲーム新作・発売予定を、発売日・価格・出版元・人数・プレイ時間・ジャンル・デザイナーの統一形式でまとめた一覧。全215タイトル、毎日更新（最終更新：2026-12-20）。各タイトルに公式・小売の情報源リンク付き。「要確認」は情報源間で記載が異なる、または未確定の項目への印。
+
+## データ
+
+- [新作・発売予定一覧](https://bodoge-db.com/): 全タイトルの発売日・価格・基本情報
+- [JSONフィード](https://bodoge-db.com/data.json): 全タイトルの事実情報を機械可読形式で提供
+- [サイトマップ](https://bodoge-db.com/sitemap.xml)
+
+## 個別ページ
+
+- [Zoo Vadis](https://bodoge-db.com/games/zoo-vadis/): 発売日 2026-12-31、価格 $55.00、出版元 Allplay
+- [Drops of Evil](https://bodoge-db.com/games/drops-of-evil/): 発売日 2027-01-15、価格 €55、出版元 Horrible Guild
+- [タイドワード](https://bodoge-db.com/games/tideward/): 発売日 2027-01-16、価格 $39.99、出版元 Avalon Hill / Hasbro
+- [ダークダンジョン](https://bodoge-db.com/games/advanced-fighting-fantasy-dark-dungeons-the-boardgame/): 発売日 2027-01-16、価格 5,940円（税込）、出版元 グループSNE
+- [ヴォイニッチ・パズル ～古文書の秘密～](https://bodoge-db.com/games/the-voynich-puzzle/): 発売日 2027-01-25、価格 9,900円（税込）、出版元 CMONジャパン
+- [ワンダーランド・ウォー：デュエル](https://bodoge-db.com/games/wonderland-s-war-duel/): 発売日 2027-01-27、価格 $59.99、出版元 Druid City Games
+- [Rocket Rollout](https://bodoge-db.com/games/rocket-rollout/): 発売日 2027-03-26、価格 $76.99（海外小売）、出版元 Days of Wonder
+- [ガウディ](https://bodoge-db.com/games/gaudi/): 発売日 2026-12-18、価格 6,600円（税込）、出版元 CMONジャパン
+- [ミアムズ](https://bodoge-db.com/games/miams/): 発売日 2026-12-18、価格 4,400円、出版元 CMONジャパン
+- [グリーンウッド](https://bodoge-db.com/games/greenwood/): 発売日 2026-12-12、価格 16,500円（税込）、出版元 テンデイズゲームズ
+- [バザールの商人たち](https://bodoge-db.com/games/game-1daa154a/): 発売日 2026-12-11、価格 4,950円（税込）、出版元 アークライト
+- [ベラヴィスタ](https://bodoge-db.com/games/bella-vista/): 発売日 2026-12-04、価格 7,700円（税込）、出版元 すごろくや
+- [YAMI](https://bodoge-db.com/games/yami/): 発売日 2026-12-04、価格 6,600円（税込）、出版元 心火ゲームズ
+- [Mercenaries Wanted](https://bodoge-db.com/games/mercenaries-wanted/): 発売日 2026-12-04、価格 $24.99、出版元 Cephalofair Games
+- [指輪物語 二つの塔：トリックテイキングゲーム](https://bodoge-db.com/games/the-lord-of-the-rings-the-two-towers-trick-taking-game/): 発売日 2026-11-30、価格 4,400円（税込）、出版元 CMON JAPAN
+- [レジサイド：第二版](https://bodoge-db.com/games/regicide/): 発売日 2026-11-30、価格 2,640円（税込）、出版元 ホビージャパン
+- [スペースラボ](https://bodoge-db.com/games/space-lab/): 発売日 2026-11-27、価格 3,300円（税込）、出版元 Engames
+- [レイルウェイブーム](https://bodoge-db.com/games/railway-boom/): 発売日 2026-11-27、価格 8,800円（税込）、出版元 アークライト
+- [コーヒーラッシュ：ウィンター](https://bodoge-db.com/games/coffee-rush-winter/): 発売日 2026-11-27、価格 5,500円（税込）、出版元 Engames
+- [Prague Unseen](https://bodoge-db.com/games/prague-unseen/): 発売日 2026-11-20、価格 $69.99、出版元 Albi / Capstone Games
+
+## 注意
+
+- 価格・発売日は情報源リンク先に基づきます。最新情報は各出版元・販売店でご確認ください。
+- 各ゲームタイトルは権利者の商標・作品名です。本サイトは非公式であり、権利者とは関係ありません。
