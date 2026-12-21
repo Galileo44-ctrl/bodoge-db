@@ -4,7 +4,7 @@
   "url": "https://bodoge-db.com/",
   "language": "ja",
   "updatedAt": "2026-12-21",
-  "count": 223,
+  "count": 231,
   "notes": [
     "needsCheck=true は情報源間で記載が異なる、または未確定の項目を含むタイトル。購入・引用前に sourceUrl 先で最新情報を確認すること。",
     "priceText は情報源の価格表記そのまま。外貨表記の日本円換算はサイト本体を参照。",
@@ -4527,6 +4527,173 @@
       "sourceName": "Libellud公式",
       "sourceUrl": "https://www.libellud.com/game/harmonies/",
       "pageUrl": "https://bodoge-db.com/#game-222"
+    },
+    {
+      "title": "Brass: Pittsburgh",
+      "originalTitle": "Brass: Pittsburgh",
+      "releaseDate": null,
+      "releaseText": "2027年予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "priceText": null,
+      "publisher": "Roxley Games",
+      "players": null,
+      "playTime": null,
+      "genres": [
+        "拡大再生産",
+        "ネットワーク構築",
+        "経済"
+      ],
+      "designer": "Gavan Brown、Martin Wallace",
+      "needsCheck": false,
+      "sourceName": "Roxley Games",
+      "sourceUrl": "https://roxley.com/products/brass-pittsburgh",
+      "pageUrl": "https://bodoge-db.com/#game-223"
+    },
+    {
+      "title": "Concordia: Special Edition",
+      "originalTitle": "Concordia: Special Edition",
+      "releaseDate": null,
+      "releaseText": "2027年7月配送予定（英語版）",
+      "releaseStatus": "発売時期のみ・未定",
+      "priceText": null,
+      "publisher": "Awaken Realms",
+      "players": null,
+      "playTime": null,
+      "genres": [
+        "拡大再生産",
+        "デッキ構築",
+        "ネットワーク構築"
+      ],
+      "designer": "Mac Gerdts",
+      "needsCheck": false,
+      "sourceName": "Gamefound（Awaken Realms）",
+      "sourceUrl": "https://gamefound.com/en/projects/awaken-realms/concordia-special-edition/updates/6",
+      "pageUrl": "https://bodoge-db.com/#game-224"
+    },
+    {
+      "title": "Personal Demons",
+      "originalTitle": "Personal Demons",
+      "releaseDate": null,
+      "releaseText": "2027年10月予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "priceText": "€34.99",
+      "publisher": "Tettix Games",
+      "players": "1〜4人",
+      "playTime": "30〜60分",
+      "genres": [
+        "拡大再生産",
+        "タイル配置",
+        "ドラフト"
+      ],
+      "designer": "Judson Cowan",
+      "needsCheck": false,
+      "sourceName": "FroGames",
+      "sourceUrl": "https://frogames.it/en/products/scheda-personal-demons",
+      "pageUrl": "https://bodoge-db.com/#game-225"
+    },
+    {
+      "title": "Glimmerdeep",
+      "originalTitle": "Glimmerdeep",
+      "releaseDate": null,
+      "releaseText": "2027年1月末までに入荷予定（販売店表示）",
+      "releaseStatus": "発売時期のみ・未定",
+      "priceText": "€49.99",
+      "publisher": "Winsmith Games",
+      "players": "1〜4人",
+      "playTime": "60分",
+      "genres": [
+        "拡大再生産",
+        "紙ペン",
+        "タイル配置"
+      ],
+      "designer": "David Smith",
+      "needsCheck": false,
+      "sourceName": "FroGames",
+      "sourceUrl": "https://frogames.business/en/products/glimmerdeep",
+      "pageUrl": "https://bodoge-db.com/#game-226"
+    },
+    {
+      "title": "Emberleaf",
+      "originalTitle": "Emberleaf",
+      "releaseDate": null,
+      "releaseText": "国内販売中（英語版）",
+      "releaseStatus": "発売時期のみ・未定",
+      "priceText": "13,200円",
+      "publisher": null,
+      "players": "1〜5人",
+      "playTime": null,
+      "genres": [
+        "拡大再生産",
+        "タイル配置",
+        "カードプレイ"
+      ],
+      "designer": null,
+      "needsCheck": false,
+      "sourceName": "CMONJAPAN Official Shop",
+      "sourceUrl": "https://cmonjapan.shop/en",
+      "pageUrl": "https://bodoge-db.com/#game-227"
+    },
+    {
+      "title": "Planet Bee",
+      "originalTitle": "Planet Bee",
+      "releaseDate": null,
+      "releaseText": "Essen 2026新作",
+      "releaseStatus": "発売時期のみ・未定",
+      "priceText": "€31.31",
+      "publisher": "Cranio Creations",
+      "players": null,
+      "playTime": null,
+      "genres": [
+        "タイル配置",
+        "セットコレクション"
+      ],
+      "designer": null,
+      "needsCheck": false,
+      "sourceName": "TLAMA games",
+      "sourceUrl": "https://www.tlamagames.com/en/board-games/page-4/?pv120=2190",
+      "pageUrl": "https://bodoge-db.com/#game-228"
+    },
+    {
+      "title": "Western Legends Stories",
+      "originalTitle": "Western Legends Stories",
+      "releaseDate": null,
+      "releaseText": "2026年10月エッセンで初披露、一般発売は支援者配送後予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "priceText": null,
+      "publisher": "Kolossal Games",
+      "players": null,
+      "playTime": null,
+      "genres": [
+        "物語",
+        "サンドボックス",
+        "探検"
+      ],
+      "designer": "Hervé Lemaître",
+      "needsCheck": false,
+      "sourceName": "IPA Game Shop",
+      "sourceUrl": "https://us.ipa-gameshop.com/saddle-up-for-essen-spiel-a-first-look-at-western-legends-stories.htm",
+      "pageUrl": "https://bodoge-db.com/#game-229"
+    },
+    {
+      "title": "Perennial",
+      "originalTitle": "Perennial",
+      "releaseDate": null,
+      "releaseText": "Kickstarter実施中（公式ページ表示）",
+      "releaseStatus": "発売時期のみ・未定",
+      "priceText": null,
+      "publisher": "Flatout Games",
+      "players": null,
+      "playTime": null,
+      "genres": [
+        "タイル配置",
+        "ドラフト",
+        "パズル"
+      ],
+      "designer": null,
+      "needsCheck": false,
+      "sourceName": "Flatout Games",
+      "sourceUrl": "https://www.flatout.games/perennial",
+      "pageUrl": "https://bodoge-db.com/#game-230"
     }
   ]
 }
