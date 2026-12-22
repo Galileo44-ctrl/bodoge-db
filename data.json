@@ -3,7 +3,7 @@
   "description": "国内外のボードゲーム新作・発売予定の事実情報（発売日・価格表記・出版元・人数・プレイ時間・ジャンル・デザイナー・情報源リンク）。毎日更新。",
   "url": "https://bodoge-db.com/",
   "language": "ja",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "count": 231,
   "notes": [
     "needsCheck=true は情報源間で記載が異なる、または未確定の項目を含むタイトル。購入・引用前に sourceUrl 先で最新情報を確認すること。",
