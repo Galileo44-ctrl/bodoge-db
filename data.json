@@ -2,6 +2,7 @@
   "name": "ボードゲーム新作データベース",
   "description": "国内外のボードゲーム新作・発売予定の事実情報（発売日・価格表記・出版元・人数・プレイ時間・ジャンル・デザイナー・情報源リンク）。毎日更新。",
   "url": "https://bodoge-db.com/",
+  "calendarUrl": "https://bodoge-db.com/releases.ics",
   "language": "ja",
   "updatedAt": "2026-12-23",
   "count": 254,

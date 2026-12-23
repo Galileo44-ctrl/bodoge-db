@@ -23,6 +23,7 @@
 <meta property="og:url" content="https://bodoge-db.com/">
 <link rel="canonical" href="https://bodoge-db.com/">
 <link rel="alternate" type="application/json" title="ボードゲーム新作データ（JSON）" href="https://bodoge-db.com/data.json">
+<link rel="alternate" type="text/calendar" title="ボードゲーム新作 発売日カレンダー（日本発売）" href="https://bodoge-db.com/releases.ics">
 <style>
 :root{--bg:#111417;--surface:#1b1f24;--line:#2c333b;--ink:#e8eaed;--muted:#9aa4ae;--accent:#57d9a3;--amber-bg:#3a2f14;--amber-ink:#f0c75e;--amber-line:#6b5518}
 @media (prefers-color-scheme:light){:root{--bg:#f6f6f4;--surface:#fff;--line:#ddd;--ink:#22262a;--muted:#5c6670;--amber-bg:#fdf3d7;--amber-ink:#7a5b00;--amber-line:#d9b84a}}
@@ -36,6 +37,11 @@ h1{font-size:1.5rem;line-height:1.4}
 .month-all{white-space:nowrap;font-size:.95rem}
 .month-scroll{max-width:100%;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:12px 0 16px;padding:2px 2px 10px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
 .month-scroll .stat-btn{flex:0 0 auto;white-space:nowrap}
+.cal-subscribe{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:14px 16px;margin:16px 0}
+.cal-subscribe h2{margin:0 0 6px;font-size:1.1rem}
+.cal-subscribe p{margin:6px 0;color:var(--muted);font-size:.92rem}
+.cal-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cal-btns .stat-btn{border-color:var(--accent);color:var(--accent);font-weight:600}
 .stat-btn{text-decoration:none;display:inline-block;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:.95rem;cursor:pointer}
 .stat-btn b{font-size:1.15rem;margin-right:4px}
 .stat-check{background:var(--amber-bg);color:var(--amber-ink);border-color:var(--amber-line)}
@@ -122,6 +128,16 @@ button:active{transform:scale(.97)}
 <div class="month-archive-head"><h2>発売月別アーカイブ</h2><a class="month-all" href="archive/">すべて見る →</a></div>
 <div class="month-scroll"><a class="stat-btn" href="2027-04/">2027年4月発売（1件）</a><a class="stat-btn" href="2027-03/">2027年3月発売（3件）</a><a class="stat-btn" href="2027-02/">2027年2月発売（2件）</a><a class="stat-btn" href="2027-01/">2027年1月発売（10件）</a><a class="stat-btn" href="2026-12/">2026年12月発売（20件）</a><a class="stat-btn" href="2026-11/">2026年11月発売（14件）</a></div>
 </nav>
+<section class="cal-subscribe" aria-label="発売日カレンダー購読">
+<h2>発売日カレンダーを購読する</h2>
+<p>日本発売・発売日確定の48タイトルを、お使いのカレンダーアプリで購読できます。発売日の変更は自動で反映されます（反映のタイミングはカレンダーアプリ側の仕様によります）。</p>
+<div class="cal-btns">
+<a class="stat-btn" href="webcal://bodoge-db.com/releases.ics" data-goatcounter-click="ics-subscribe-webcal" data-goatcounter-title="発売日カレンダー購読（webcal）">カレンダーアプリで購読</a>
+<a class="stat-btn" href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Fbodoge-db.com%2Freleases.ics" rel="noopener" target="_blank" data-goatcounter-click="ics-subscribe-google" data-goatcounter-title="発売日カレンダー購読（Google）">Googleカレンダーに追加</a>
+<button class="stat-btn" type="button" id="ics-copy" data-goatcounter-click="ics-copy-url" data-goatcounter-title="発売日カレンダーURLコピー">購読URLをコピー</button>
+</div>
+<p>購読URL：https://bodoge-db.com/releases.ics</p>
+</section>
 <div class="check-note"><span class="badge">要確認</span>
 <p>『要確認』は、情報源によって発売日・価格などの記載が異なっている、または確定した情報がまだ出ていない項目につく印です。購入前に情報源リンク先で最新情報をご確認ください。</p></div>
 
@@ -157,7 +173,7 @@ button:active{transform:scale(.97)}
 <p>情報源によって発売日・価格などの記載が異なっている、または確定した情報がまだ出ていない項目につく印です。</p>
 </section>
 <footer>
-<p><a href="site-privacy.html">プライバシーポリシー</a> ／ <a href="privacy.html">プライバシーポリシー（ボドゲスコア Muzu）</a> ／ <a href="data.json">データ（JSON）</a> ／ <a href="llms.txt">llms.txt</a></p>
+<p><a href="site-privacy.html">プライバシーポリシー</a> ／ <a href="privacy.html">プライバシーポリシー（ボドゲスコア Muzu）</a> ／ <a href="data.json">データ（JSON）</a> ／ <a href="releases.ics">発売日カレンダー（.ics）</a> ／ <a href="llms.txt">llms.txt</a></p>
 <p>価格・発売日は情報源リンク先の情報に基づきます。最新の情報は各出版元・販売店でご確認ください。外貨価格の「約○○円」は2026年12月16日時点の為替レート（€1=174円、$1=161.7円、£1=208.5円、CAD1=112.3円、AUD1=104.4円）による参考換算です。</p>
 <!-- 収益化の開示文：広告・アフィリエイト有効化時に表示する
 <p>当サイトは、Amazonのアソシエイトとして、適格販売により収入を得ています。また、第三者配信の広告サービスを利用しています。</p>
@@ -327,6 +343,18 @@ document.addEventListener("click", e => {
   }
 });
 document.addEventListener("keydown", e => { if (e.key === "Escape") lb.classList.remove("open"); });
+// 発売日カレンダー購読URLのコピー
+const icsCopy = document.getElementById("ics-copy");
+if (icsCopy) icsCopy.addEventListener("click", async () => {
+  const url = "https://bodoge-db.com/releases.ics";
+  try {
+    await navigator.clipboard.writeText(url);
+    icsCopy.textContent = "コピーしました";
+  } catch (e) {
+    window.prompt("購読URLをコピーしてください", url);
+  }
+  setTimeout(() => { icsCopy.textContent = "購読URLをコピー"; }, 2500);
+});
 </script>
 </main>
 <script data-goatcounter="https://bodoge-db.goatcounter.com/count"

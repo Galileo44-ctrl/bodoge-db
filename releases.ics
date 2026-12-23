@@ -1,0 +1,780 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//bodoge-db.com//Board Game Releases//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:ボードゲーム新作 発売日（日本発売）
+X-WR-CALNAME:ボードゲーム新作 発売日（日本発売）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:PT24H
+X-WR-CALDESC:日本発売・発売日確定のボードゲーム新作の
+ 発売日カレンダー。bodoge-db.com が毎日更新します。
+BEGIN:VEVENT
+UID:e0df8eeade722c8f813340b2a373b88c@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+SUMMARY:エレメンティカ 発売
+DESCRIPTION:『エレメンティカ』の発売日です。\n出版元：1
+ 4games\n価格：8\,800円（希望小売価格）\n人数：1～4人\nプ
+ レイ時間：60～100分\n情報源：https://www.yodobashi.com/product/
+ 100000001009944686/\nボードゲーム新作データベース：https://
+ bodoge-db.com/
+URL:https://bodoge-db.com/#game-71
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:9708ef71fd6ad49e0f3fed7bb70a1ae1@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:リコール 発売
+DESCRIPTION:『リコール』の発売日です。\n出版元：ホビー
+ ジャパン\n価格：14\,300円\n人数：1～4人\nプレイ時間：90
+ 分\n情報源：https://www.oricon.co.jp/article/3325426/\nボードゲ
+ ーム新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-68
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:981789d45a55545336abab05584ce68e@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:DUAL LIFE 発売
+DESCRIPTION:『DUAL LIFE』の発売日です。\n出版元：Ponyoc Games\
+ n価格：4\,000円\n人数：4人\n情報源：https://gamemarket.jp/game
+ /188778\nボードゲーム新作データベース：https://bodoge-db.co
+ m/
+URL:https://bodoge-db.com/#game-62
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:49d9e9ae7725b1ada50df9eb1b586f84@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:ぼくをあててね 発売
+DESCRIPTION:『ぼくをあててね』の発売日です。\n出版元：O
+ n bOARd\n価格：1\,500円\n情報源：https://gamemarket.jp/game/189052
+ \nボードゲーム新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-63
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:b19dc6b703a496b9a3ea4272a41c2fbb@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:ドナウのしずく 発売
+DESCRIPTION:『ドナウのしずく』の発売日です。\n出版元：H
+ ead Quarter Games\n価格：8\,000円\n人数：2～4人\nプレイ時間
+ ：90～120分\n情報源：https://hqgamesjp.com/blog\nボードゲーム
+ 新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-61
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:0eb950f3136d8253d8d77f877eb2b8e1@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:百択島サバイバルクラフト 発売
+DESCRIPTION:『百択島サバイバルクラフト』の発売日です。
+ \n出版元：よぐゲーム\n価格：2\,000円\n人数：3～6人\nプ
+ レイ時間：40～60分\n情報源：https://gamemarket.jp/game/189120\n
+ ボードゲーム新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-60
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:f67adbee67489382ed3f1133be5b993f@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:マジカルインサイダー 発売
+DESCRIPTION:『マジカルインサイダー』の発売日です。\n出
+ 版元：オインクゲームズ\n価格：2\,970円（税込）\n人数
+ ：3～8人\nプレイ時間：約15分\n情報源：https://oinkgames.com
+ /ja/games/analog/insider-magic/\nボードゲーム新作データベー
+ ス：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-56
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:ca95911dd7e27277e6622999a51a35ec@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ハーモニーズ：クレッシェンド 日本語版 発売
+DESCRIPTION:『ハーモニーズ：クレッシェンド 日本語版』
+ の発売日です。\n出版元：ホビージャパン\n価格：3\,300
+ 円\n人数：1〜4人\nプレイ時間：30分\n情報源：https://shopp
+ ing.jreast.co.jp/products/detail/s248/s248-3558387009491\nボードゲー
+ ム新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-51
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:ecf9daf4b3269c9b2cf43c42b65ead18@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:ワイン＆チーズ 日本語版 発売
+DESCRIPTION:『ワイン＆チーズ 日本語版』の発売日です。\n
+ 出版元：ホビージャパン\n価格：5\,280円\n人数：2人\nプ
+ レイ時間：45〜75分\n情報源：https://www.yodobashi.com/product/1
+ 00000001010253187/\nボードゲーム新作データベース：https://b
+ odoge-db.com/
+URL:https://bodoge-db.com/#game-50
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:08eb7c21f81761395de93ae9870bcf1e@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:ど平民 発売
+DESCRIPTION:『ど平民』の発売日です。\n出版元：高橋書店\
+ n価格：2\,200円（税込）\n人数：2～5人\nプレイ時間：10
+ ～20分\n情報源：https://prtimes.jp/main/html/rd/p/000005212.00000367
+ 0.html\nボードゲーム新作データベース：https://bodoge-db.com
+ /
+URL:https://bodoge-db.com/#game-49
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:453f1bb5e123119e86c7904d422cb500@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:ファイナルファンタジーVII 神羅ビルを登れ 発売
+DESCRIPTION:『ファイナルファンタジーVII 神羅ビルを登れ
+ 』の発売日です。\n出版元：スクウェア・エニックス\n
+ 価格：4\,400円（税込）\n人数：1～5人\nプレイ時間：15～
+ 30分\n情報源：https://www.mapion.co.jp/news/release/000000338.0001287
+ 34-all/\nボードゲーム新作データベース：https://bodoge-db.co
+ m/
+URL:https://bodoge-db.com/#game-48
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:ba12fde1e4a17a37590d87feb627c854@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:テサウロス 発売
+DESCRIPTION:『テサウロス』の発売日です。\n出版元：テン
+ デイズゲームズ\n価格：14\,300円（税込）\n人数：1～4人\
+ nプレイ時間：45～180分\n情報源：https://tendaysgames.shop/?pid
+ =194099777\nボードゲーム新作データベース：https://bodoge-db
+ .com/
+URL:https://bodoge-db.com/#game-47
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:6dfd5305d6e9c0a76762cf59fcc73802@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:お前、もしかしてロケット団？ 発売
+DESCRIPTION:『お前、もしかしてロケット団？』の発売日で
+ す。\n出版元：株式会社ポケモン\n価格：2\,200円（税込
+ ）\n人数：4～6人\nプレイ時間：30分～\n情報源：https://ne
+ ws.denfaminicogamer.jp/news/2611123i\nボードゲーム新作データベ
+ ース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-46
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:b7852fa1cd09262ad68f79038b7b73e0@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:インポスターパーティー（第二版） 発売
+DESCRIPTION:『インポスターパーティー（第二版）』の発売
+ 日です。\n出版元：UNPOT Game Lab\n価格：2\,750円（税込）\n
+ 情報源：https://boardgame-jp.com/inposter-party/\nボードゲーム
+ 新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-45
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:ab194aee10452242a1733db4cada89de@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:コーヒーラッシュ：ウィンター 発売
+DESCRIPTION:『コーヒーラッシュ：ウィンター』の発売日で
+ す。\n出版元：Engames\n価格：5\,500円（税込）\n人数：2～
+ 4人\nプレイ時間：30～40分\n情報源：https://note.com/umegame20
+ 26/n/nb83ce051ea06\nボードゲーム新作データベース：https://b
+ odoge-db.com/
+URL:https://bodoge-db.com/games/coffee-rush-winter/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:f4933e28b5bcfa83ce699ff093f312fd@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:スペースラボ 発売
+DESCRIPTION:『スペースラボ』の発売日です。\n出版元：Enga
+ mes\n価格：3\,300円（税込）\n人数：1～4人\nプレイ時間：
+ 20分\n情報源：https://broad.tokyo/newgames/%e3%82%b9%e3%83%9a%e3%83%b
+ c%e3%82%b9%e3%83%a9%e3%83%9c\nボードゲーム新作データベース
+ ：https://bodoge-db.com/
+URL:https://bodoge-db.com/games/space-lab/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:7d9ddccfba77803694f9e74fcbc2bdb8@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:ハムスタリウム 発売
+DESCRIPTION:『ハムスタリウム』の発売日です。\n出版元：M
+ ARU. Game Design\n価格：9\,900円（税込）\n人数：1～4人\nプ
+ レイ時間：人数×約40分（40～160分）\n※発売日・価格は
+ 要確認。最新情報は情報源でご確認ください。\n情報源
+ ：https://marugame.base.shop/items/165697304\nボードゲーム新作デ
+ ータベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-39
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:2867ed103013ead3312b908643febad8@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:レイルウェイブーム 発売
+DESCRIPTION:『レイルウェイブーム』の発売日です。\n出版
+ 元：アークライト\n価格：8\,800円（税込）\n人数：2～4
+ 人\nプレイ時間：60～120分\n情報源：https://arclightgames.jp/p
+ roduct/828raien/\nボードゲーム新作データベース：https://bod
+ oge-db.com/
+URL:https://bodoge-db.com/games/railway-boom/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:fb7d2158b084706f2002d2b1d668cf39@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:SETI：地球外知的生命体探査 発売
+DESCRIPTION:『SETI：地球外知的生命体探査』の発売日です
+ 。\n出版元：ホビージャパン\n価格：13\,200円（税込）\n
+ 人数：1～4人\nプレイ時間：40～160分\n※発売日・価格は
+ 要確認。最新情報は情報源でご確認ください。\n情報源
+ ：https://www.hlj.co.jp/product/HBJ02793\nボードゲーム新作デー
+ タベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-36
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:4a3e1cebe6d65bbc534a16a939c4bdcc@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:レジサイド：第二版 発売
+DESCRIPTION:『レジサイド：第二版』の発売日です。\n出版
+ 元：ホビージャパン\n価格：2\,640円（税込）\n人数：1～
+ 4人\nプレイ時間：5～20分\n情報源：https://www.gamer.ne.jp/new
+ s/202611140019/\nボードゲーム新作データベース：https://bodo
+ ge-db.com/
+URL:https://bodoge-db.com/games/regicide/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:45d7e7de9779904bd02c32c6e402d8f4@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:指輪物語 二つの塔：トリックテイキングゲーム 
+ 発売
+DESCRIPTION:『指輪物語 二つの塔：トリックテイキングゲ
+ ーム』の発売日です。\n出版元：CMON JAPAN\n価格：4\,400円
+ （税込）\n人数：1～4人\nプレイ時間：20分\n情報源：http
+ s://cmonjapan.shop/blogs/news/two-towers-trick-taking-game-preorder\nボ
+ ードゲーム新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/games/the-lord-of-the-rings-the-two-towers-trick-
+ taking-game/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:5c460c9ad64acbfc6ff485078fdd0780@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:ボスファイターズQR 日本語版 発売
+DESCRIPTION:『ボスファイターズQR 日本語版』の発売日です
+ 。\n出版元：ホビージャパン\n価格：7\,700円\n人数：2〜4
+ 人\nプレイ時間：40〜60分\n※発売日・価格は要確認。最
+ 新情報は情報源でご確認ください。\n情報源：https://www.
+ oricon.co.jp/article/3430146\nボードゲーム新作データベース
+ ：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-35
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:68d14d5137b09b4788029c698771fe37@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:YAMI 発売
+DESCRIPTION:『YAMI』の発売日です。\n出版元：心火ゲームズ
+ \n価格：6\,600円（税込）\n人数：2～4人\nプレイ時間：15
+ ～30分\n情報源：https://shop.yellowsubmarine.co.jp/products/detail/9
+ 7727\nボードゲーム新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/games/yami/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:53c77b20260467b1d672d20b546ba164@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:ベラヴィスタ 発売
+DESCRIPTION:『ベラヴィスタ』の発売日です。\n出版元：す
+ ごろくや\n価格：7\,700円（税込）\n人数：2～4人\nプレイ
+ 時間：30～45分\n情報源：https://tgiw.info/2026/11/bella-vistaj.ht
+ ml\nボードゲーム新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/games/bella-vista/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:8fc64a034d7778f26068a8dad8fac881@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:未開の星のミトラ 発売
+DESCRIPTION:『未開の星のミトラ』の発売日です。\n出版元
+ ：アークライト\n価格：3\,300円\n人数：2〜6人\nプレイ時
+ 間：10〜30分\n情報源：https://shop.yellowsubmarine.co.jp/products/
+ detail/97828\nボードゲーム新作データベース：https://bodoge-
+ db.com/
+URL:https://bodoge-db.com/#game-31
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:3a7ff91d4dd6bdbb30f4859f1e816dc3@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:禁足地 発売
+DESCRIPTION:『禁足地』の発売日です。\n出版元：すごろく
+ や\n価格：3\,300円\n人数：2〜6人\nプレイ時間：30分\n情
+ 報源：https://sugorokuya.jp/events/92/1\nボードゲーム新作デー
+ タベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-32
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:1a79b4c3ea38e5bd37059c2cf8f03174@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:狩野 発売
+DESCRIPTION:『狩野』の発売日です。\n出版元：ホビージャ
+ パン\n価格：6\,600円（税込）\n人数：1～4人\nプレイ時間
+ ：35分\n情報源：https://hobbyjapan.games/kano/\nボードゲーム
+ 新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-29
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:3eee177b911b13d1186f679100aea783@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:ウボンゴ ハローキティ 発売
+DESCRIPTION:『ウボンゴ ハローキティ』の発売日です。\n出
+ 版元：ジーピー\n価格：1\,760円\n人数：1〜4人\nプレイ時
+ 間：15分\n情報源：https://prtimes.jp/main/html/rd/p/000000082.00005
+ 1468.html\nボードゲーム新作データベース：https://bodoge-db.
+ com/
+URL:https://bodoge-db.com/#game-27
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:8e0a044916c7a22bbcea9931ecbae8c2@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:カタン 航海者5-6人拡張版 発売
+DESCRIPTION:『カタン 航海者5-6人拡張版』の発売日です。\n
+ 出版元：株式会社ジーピー\n価格：3\,300円（税込）\n人
+ 数：5〜6人\nプレイ時間：90分以上\n情報源：https://prtimes
+ .jp/main/html/rd/p/000000090.000051468.html\nボードゲーム新作デ
+ ータベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-28
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:0643379a322a680d259e4b48355504dc@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:バザールの商人たち 発売
+DESCRIPTION:『バザールの商人たち』の発売日です。\n出版
+ 元：アークライト\n価格：4\,950円（税込）\n人数：4～8
+ 人\nプレイ時間：15～30分\n情報源：https://boardgame-jp.com/me
+ rchants-of-the-bazaar/\nボードゲーム新作データベース：https
+ ://bodoge-db.com/
+URL:https://bodoge-db.com/games/game-1daa154a/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:5ffb1c0e35d8ca0e48403b2b850314e4@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:グリーンウッド 発売
+DESCRIPTION:『グリーンウッド』の発売日です。\n出版元：
+ テンデイズゲームズ\n価格：16\,500円（税込）\n人数：1
+ ～4人\nプレイ時間：40～160分（人数×40分）\n情報源：htt
+ ps://tendaysgames.shop/?pid=194546220\nボードゲーム新作データ
+ ベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/games/greenwood/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:b483fbd842f89abbadba7fa88f911fe3@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:ウソぎらい 発売
+DESCRIPTION:『ウソぎらい』の発売日です。\n出版元：JELLY J
+ ELLY GAMES\n価格：1\,980円\n人数：2人\nプレイ時間：15分\n
+ 情報源：https://jelly2games.com/usogirai\nボードゲーム新作デ
+ ータベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-24
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:763dc66f56ab69d11bafddb4104e0d59@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:フォッシリウム 発売
+DESCRIPTION:『フォッシリウム』の発売日です。\n出版元：1
+ 4games\n価格：9\,900円（税込）\n人数：1～4人\nプレイ時間
+ ：約90分\n情報源：https://tgiw.info/2026/12/fossiliumj.html\nボー
+ ドゲーム新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-23
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:7e1e211df1f9a224175c9b02de63a620@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:オークス・アップ！ 発売
+DESCRIPTION:『オークス・アップ！』の発売日です。\n出版
+ 元：アークライト\n価格：5\,720円\n人数：2〜5人\nプレイ
+ 時間：30分\n情報源：https://prod.hlj.co.jp/product/ACL32185\nボ
+ ードゲーム新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-20
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:c7f7512b7e7cb930ad424591bace3859@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:ガウディ 発売
+DESCRIPTION:『ガウディ』の発売日です。\n出版元：CMONジャ
+ パン\n価格：6\,600円（税込）\n人数：1～4人\nプレイ時間
+ ：60～100分\n情報源：https://cmonjapan.shop/en/collections/%E6%96%B
+ 0%E7%9D%80%E5%95%86%E5%93%81/products/gaudi\nボードゲーム新作デ
+ ータベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/games/gaudi/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:d2f6dcc18aa74e845d9c3bb86bb10380@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:ドラゴンクエスト モンスターしょうぎ Let's catch mo
+ nsters！ 発売
+DESCRIPTION:『ドラゴンクエスト モンスターしょうぎ Let's c
+ atch monsters！』の発売日です。\n出版元：スクウェア・
+ エニックス\n価格：2\,420円（税込）\n人数：2人\nプレイ
+ 時間：5分〜\n情報源：https://www.yodobashi.com/product/1000000010
+ 10019400/\nボードゲーム新作データベース：https://bodoge-db.
+ com/
+URL:https://bodoge-db.com/#game-21
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:1a4d6868cd2626dc6756a3a888c5ee81@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:ミアムズ 発売
+DESCRIPTION:『ミアムズ』の発売日です。\n出版元：CMONジャ
+ パン\n価格：4\,400円\n人数：1〜5人\nプレイ時間：30分\n
+ 情報源：https://cmonjapan.shop/en/blogs/news\nボードゲーム新作
+ データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/games/miams/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:d5bd2b3fd0e1a9e5058ede4e2f6ec8db@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:レイルウェイ・ポーター 拡張セット：新たな旅路
+  発売
+DESCRIPTION:『レイルウェイ・ポーター 拡張セット：新た
+ な旅路』の発売日です。\n出版元：Saashi & Saashi\n価格：2
+ \,530円（税込）\n人数：2～4人\nプレイ時間：30分\n情報
+ 源：https://saashiandsaashi.com/ja/products/rp_newdestinations\nボー
+ ドゲーム新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-22
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:dcae0f935e31d0368881d7dd37e76f71@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:ゴールデンカムイ ヒグマのスープ 発売
+DESCRIPTION:『ゴールデンカムイ ヒグマのスープ』の発売
+ 日です。\n出版元：集英社／集英社ゲームズ\n価格：4\,4
+ 00円（税込）\n人数：2人～\nプレイ時間：5分～\n情報源
+ ：https://gamebiz.jp/news/436144\nボードゲーム新作データベー
+ ス：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:11c366d41c0b916e3acd2dd631f53720@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:ダークダンジョン 発売
+DESCRIPTION:『ダークダンジョン』の発売日です。\n出版元
+ ：グループSNE\n価格：5\,940円（税込）\n人数：1〜6人\nプ
+ レイ時間：30分×人数分\n情報源：https://www.groupsne.co.jp/pr
+ oducts/bg/darkdungeons/index.html\nボードゲーム新作データベー
+ ス：https://bodoge-db.com/
+URL:https://bodoge-db.com/games/advanced-fighting-fantasy-dark-dungeons-the
+ -boardgame/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:733c0f2ecb54e92c52dabad8bef50be8@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:ヴォイニッチ・パズル ～古文書の秘密～ 発売
+DESCRIPTION:『ヴォイニッチ・パズル ～古文書の秘密～』
+ の発売日です。\n出版元：CMONジャパン\n価格：9\,900円（
+ 税込）\n人数：1～4人\nプレイ時間：90～120分\n情報源：h
+ ttps://cmonjapan.shop/products/voynich-puzzle\nボードゲーム新作デ
+ ータベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/games/the-voynich-puzzle/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:2fbc3320c865a16f3558752a4c815f52@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:イーオンズ・エンド拡張 古きものたち 発売
+DESCRIPTION:『イーオンズ・エンド拡張 古きものたち』の
+ 発売日です。\n出版元：アークライト\n価格：2\,750円（
+ 税込）\n人数：1～4人\nプレイ時間：60分\n情報源：https:/
+ /arclightgames.jp/product/174ghl/\nボードゲーム新作データベー
+ ス：https://bodoge-db.com/
+URL:https://bodoge-db.com/games/aeons-end-the-ancients/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:1cc201731b7546bce58e0d20132125a5@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:イーオンズ・エンド拡張 砕けた理想 発売
+DESCRIPTION:『イーオンズ・エンド拡張 砕けた理想』の発
+ 売日です。\n出版元：アークライト\n価格：2\,750円（税
+ 込）\n人数：1～4人\nプレイ時間：60分\n情報源：https://ar
+ clightgames.jp/product/167ntp/\nボードゲーム新作データベース
+ ：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-11
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:b6933145715a9a3181ce666dfe2cd5fe@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:イーオンズ・エンド拡張 荒野へ 発売
+DESCRIPTION:『イーオンズ・エンド拡張 荒野へ』の発売日
+ です。\n出版元：アークライト\n価格：2\,750円（税込）\
+ n人数：1～4人\nプレイ時間：60分\n情報源：https://arclightg
+ ames.jp/product/150vbo/\nボードゲーム新作データベース：http
+ s://bodoge-db.com/
+URL:https://bodoge-db.com/games/aeons-end-into-the-wild/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:ef66305434ae2f66dcd142ac956ee7a3@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:遺失物統轄機構 ボードゲーム ルーム・アフター
+ ・ルーム 発売
+DESCRIPTION:『遺失物統轄機構 ボードゲーム ルーム・アフ
+ ター・ルーム』の発売日です。\n出版元：KADOKAWA\n価格
+ ：4\,510円（税込）\n人数：1～4人\n情報源：https://www.kadok
+ awa.co.jp/product/322607001017/\nボードゲーム新作データベー
+ ス：https://bodoge-db.com/
+URL:https://bodoge-db.com/games/game-d4cb6ce7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:6d2c0a6cb9ca34d9ef6156048dfd5219@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Mālum（マールム） リンゴゲーム 発売
+DESCRIPTION:『Mālum（マールム） リンゴゲーム』の発売日
+ です。\n出版元：スクウェア・エニックス\n価格：3\,300
+ 円\n人数：2人\nプレイ時間：約10分\n情報源：https://www.ga
+ mer.ne.jp/news/202612140017/\nボードゲーム新作データベース
+ ：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-13
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:53c9de97e3ee649ff666ca4c4dcd9ea1@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:カードゲーム ドラゴンクエスト あつまれ！スラ
+ イム 発売
+DESCRIPTION:『カードゲーム ドラゴンクエスト あつまれ！
+ スライム』の発売日です。\n出版元：スクウェア・エニ
+ ックス\n価格：3\,300円（税込）\n人数：2〜5人\nプレイ時
+ 間：5〜15分\n情報源：https://store.jp.square-enix.com/estore/g/gMW
+ 54108/\nボードゲーム新作データベース：https://bodoge-db.com
+ /
+URL:https://bodoge-db.com/games/game-013e0e0f/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:3a80e562c92449d6d7dc46d043ea6b97@bodoge-db.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:チョコボのスカウトフレンジーボードゲーム 発売
+DESCRIPTION:『チョコボのスカウトフレンジーボードゲーム
+ 』の発売日です。\n出版元：スクウェア・エニックス\n
+ 価格：4\,400円（税込）\n人数：2～5人\nプレイ時間：約30
+ 分\n情報源：https://essential-japan.com/news/square-enix-reveals-new-
+ official-final-fantasy-chocobo-board-game-ahead-of-2027-release/\nボー
+ ドゲーム新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-16
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+END:VCALENDAR

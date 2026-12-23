@@ -6,6 +6,7 @@
 
 - [新作・発売日一覧](https://bodoge-db.com/): 全タイトルの発売日・価格・基本情報
 - [JSONフィード](https://bodoge-db.com/data.json): 全タイトルの事実情報を機械可読形式で提供
+- [発売日カレンダー（.ics）](https://bodoge-db.com/releases.ics): 日本発売・発売日確定48タイトルの終日イベント。カレンダーアプリで購読可能（webcal://bodoge-db.com/releases.ics）
 - [サイトマップ](https://bodoge-db.com/sitemap.xml)
 
 ## 発売月別アーカイブ
