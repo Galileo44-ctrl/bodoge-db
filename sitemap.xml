@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://bodoge-db.com/</loc><lastmod>2026-12-23</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://bodoge-db.com/archive/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://bodoge-db.com/site-privacy.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url><loc>https://bodoge-db.com/privacy.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url><loc>https://bodoge-db.com/2026-06/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>

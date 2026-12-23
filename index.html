@@ -31,6 +31,11 @@ main{max-width:960px;margin:0 auto;padding:16px}
 h1{font-size:1.5rem;line-height:1.4}
 .lead{color:var(--muted)}
 .stats{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.month-archive-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.month-archive-head h2{margin-bottom:0}
+.month-all{white-space:nowrap;font-size:.95rem}
+.month-scroll{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:12px 0 16px;padding:2px 2px 10px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.month-scroll .stat-btn{flex:0 0 auto;white-space:nowrap}
 .stat-btn{text-decoration:none;display:inline-block;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:.95rem;cursor:pointer}
 .stat-btn b{font-size:1.15rem;margin-right:4px}
 .stat-check{background:var(--amber-bg);color:var(--amber-ink);border-color:var(--amber-line)}
@@ -114,8 +119,8 @@ button:active{transform:scale(.97)}
 <p class="lead hero-seq hero-seq-3" id="datapoint">全245タイトル（データ更新：2026-12-23）</p>
 <div class="stats hero-seq hero-seq-4" id="stats"><a class="stat-btn" href="#upcoming"><b>18</b>発売予定（日付確定） ↓</a><a class="stat-btn" href="#released"><b>53</b>発売済み ↓</a><a class="stat-btn" href="#tbd"><b>174</b>発売時期のみ・未定 ↓</a></div>
 <nav aria-label="発売月別アーカイブ">
-<h2>発売月別アーカイブ</h2>
-<div class="stats"><a class="stat-btn" href="2026-06/">2026年6月発売（1件）</a><a class="stat-btn" href="2026-08/">2026年8月発売（3件）</a><a class="stat-btn" href="2026-09/">2026年9月発売（1件）</a><a class="stat-btn" href="2026-10/">2026年10月発売（17件）</a><a class="stat-btn" href="2026-11/">2026年11月発売（14件）</a><a class="stat-btn" href="2026-12/">2026年12月発売（19件）</a><a class="stat-btn" href="2027-01/">2027年1月発売（10件）</a><a class="stat-btn" href="2027-02/">2027年2月発売（2件）</a><a class="stat-btn" href="2027-03/">2027年3月発売（3件）</a><a class="stat-btn" href="2027-04/">2027年4月発売（1件）</a></div>
+<div class="month-archive-head"><h2>発売月別アーカイブ</h2><a class="month-all" href="archive/">すべて見る →</a></div>
+<div class="month-scroll"><a class="stat-btn" href="2026-11/">2026年11月発売（14件）</a><a class="stat-btn" href="2026-12/">2026年12月発売（19件）</a><a class="stat-btn" href="2027-01/">2027年1月発売（10件）</a><a class="stat-btn" href="2027-02/">2027年2月発売（2件）</a><a class="stat-btn" href="2027-03/">2027年3月発売（3件）</a><a class="stat-btn" href="2027-04/">2027年4月発売（1件）</a></div>
 </nav>
 <div class="check-note"><span class="badge">要確認</span>
 <p>『要確認』は、情報源によって発売日・価格などの記載が異なっている、または確定した情報がまだ出ていない項目につく印です。購入前に情報源リンク先で最新情報をご確認ください。</p></div>
