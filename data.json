@@ -3,7 +3,7 @@
   "description": "国内外のボードゲーム新作・発売予定の事実情報（発売日・価格表記・出版元・人数・プレイ時間・ジャンル・デザイナー・情報源リンク）。毎日更新。",
   "url": "https://bodoge-db.com/",
   "language": "ja",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "count": 245,
   "notes": [
     "needsCheck=true は情報源間で記載が異なる、または未確定の項目を含むタイトル。購入・引用前に sourceUrl 先で最新情報を確認すること。",
@@ -2236,8 +2236,8 @@
       ],
       "designer": "Reiner Knizia",
       "needsCheck": true,
-      "sourceName": "CMONJAPAN公式Bluesky",
-      "sourceUrl": "https://bsky.app/profile/cmonjapan.bsky.social/post/3n4u4px3r2e26",
+      "sourceName": "ボドペディア（boardgamepedia.com）",
+      "sourceUrl": "https://boardgamepedia.com/hobbit-there-and-back-again/",
       "pageUrl": "https://bodoge-db.com/#game-112"
     },
     {
