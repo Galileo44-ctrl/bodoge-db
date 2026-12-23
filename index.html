@@ -34,7 +34,7 @@ h1{font-size:1.5rem;line-height:1.4}
 .month-archive-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 .month-archive-head h2{margin-bottom:0}
 .month-all{white-space:nowrap;font-size:.95rem}
-.month-scroll{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:12px 0 16px;padding:2px 2px 10px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.month-scroll{max-width:100%;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:12px 0 16px;padding:2px 2px 10px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
 .month-scroll .stat-btn{flex:0 0 auto;white-space:nowrap}
 .stat-btn{text-decoration:none;display:inline-block;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:.95rem;cursor:pointer}
 .stat-btn b{font-size:1.15rem;margin-right:4px}
@@ -55,16 +55,16 @@ h1{font-size:1.5rem;line-height:1.4}
 .toolbar{padding:10px 0}
 .toolbar-row{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5;display:flex;gap:8px}
 #count{margin:6px 0}
-.toolbar input[type="search"]{flex:1;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1rem}
+.toolbar input[type="search"]{flex:1;min-width:0;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1rem}
 .toolbar button{padding:10px 16px;border-radius:10px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);cursor:pointer}
 #filterpanel{display:flex;flex-wrap:wrap;gap:10px;padding:10px 0}
-#filterpanel label{font-size:.85rem;color:var(--muted);display:flex;flex-direction:column;gap:4px}
-#filterpanel select{padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+#filterpanel label{font-size:.85rem;color:var(--muted);display:flex;flex-direction:column;gap:4px;flex:1 1 150px;min-width:0}
+#filterpanel select{width:100%;min-width:0;max-width:100%;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
 .group{margin-top:28px;scroll-margin-top:110px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
 .card h3{margin:6px 0}
 .card .orig{color:var(--muted);font-weight:normal;font-size:.9rem}
-.card dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:8px 0;font-size:.92rem}
+.card{overflow-wrap:break-word}.card dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:8px 0;font-size:.92rem}
 .card dt{color:var(--muted)}
 .card img{max-width:min(100%,420px);height:auto;border-radius:8px;display:block}
 .card-media img{width:100%;cursor:zoom-in}
@@ -81,7 +81,7 @@ h1{font-size:1.5rem;line-height:1.4}
 }
 .imglabel{font-size:.8rem;color:var(--muted);margin-top:8px}
 .desc{font-size:.95rem}
-.src{font-size:.85rem}
+.src{font-size:.85rem;overflow-wrap:anywhere}
 .ad-slot{border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center;padding:18px;margin:16px 0;font-size:.85rem}
 footer{color:var(--muted);font-size:.85rem;margin:40px 0 20px}
 
