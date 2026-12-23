@@ -17,8 +17,10 @@
 - [ヴォイニッチ・パズル ～古文書の秘密～](https://bodoge-db.com/games/the-voynich-puzzle/): 発売日 2027-01-25、価格 9,900円（税込）、出版元 CMONジャパン
 - [ワンダーランド・ウォー：デュエル](https://bodoge-db.com/games/wonderland-s-war-duel/): 発売日 2027-01-27、価格 $59.99、出版元 Druid City Games
 - [イーオンズ・エンド拡張 荒野へ](https://bodoge-db.com/games/aeons-end-into-the-wild/): 発売日 2027-01-29、価格 2,750円（税込）、出版元 アークライト
+- [イーオンズ・エンド拡張 古きものたち](https://bodoge-db.com/games/aeons-end-the-ancients/): 発売日 2027-01-29、価格 2,750円（税込）、出版元 アークライト
 - [遺失物統轄機構 ボードゲーム ルーム・アフター・ルーム](https://bodoge-db.com/games/game-d4cb6ce7/): 発売日 2027-02-18、価格 4,510円（税込）、出版元 KADOKAWA
 - [Rocket Rollout](https://bodoge-db.com/games/rocket-rollout/): 発売日 2027-03-26、価格 $76.99（海外小売）、出版元 Days of Wonder
+- [カードゲーム ドラゴンクエスト あつまれ！スライム](https://bodoge-db.com/games/game-013e0e0f/): 発売日 2027-03-26、価格 3,300円（税込）、出版元 スクウェア・エニックス
 - [ガウディ](https://bodoge-db.com/games/gaudi/): 発売日 2026-12-18、価格 6,600円（税込）、出版元 CMONジャパン
 - [ミアムズ](https://bodoge-db.com/games/miams/): 発売日 2026-12-18、価格 4,400円、出版元 CMONジャパン
 - [グリーンウッド](https://bodoge-db.com/games/greenwood/): 発売日 2026-12-12、価格 16,500円（税込）、出版元 テンデイズゲームズ
