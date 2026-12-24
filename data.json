@@ -5,7 +5,7 @@
   "calendarUrl": "https://bodoge-db.com/releases.ics",
   "language": "ja",
   "updatedAt": "2026-12-24",
-  "count": 254,
+  "count": 264,
   "notes": [
     "needsCheck=true は情報源間で記載が異なる、または未確定の項目を含むタイトル。購入・引用前に sourceUrl 先で最新情報を確認すること。",
     "priceText は情報源の価格表記そのまま。外貨表記の日本円換算はサイト本体を参照。",
@@ -5420,6 +5420,216 @@
       "sourceName": "Flatout Games公式",
       "sourceUrl": "https://www.flatout.games/thats-fishy",
       "pageUrl": "https://bodoge-db.com/#game-253"
+    },
+    {
+      "title": "リュウグウ",
+      "originalTitle": "RYUGU the Fleeting Paradise",
+      "releaseDate": null,
+      "releaseText": "2027年8月配送予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "日本発売",
+      "priceText": "11,880円～（Basic Pledge）",
+      "publisher": "14games",
+      "players": "1～4人",
+      "playTime": "60～140分",
+      "genres": [
+        "ワーカープレイスメント",
+        "拡大再生産"
+      ],
+      "designer": "Akashi, Isao Mukai",
+      "needsCheck": false,
+      "sourceName": "Kickstarter（14games公式キャンペーン）",
+      "sourceUrl": "https://www.kickstarter.com/projects/14games/ryugu/rewards",
+      "pageUrl": "https://bodoge-db.com/#game-254"
+    },
+    {
+      "title": "ORCHESTRA",
+      "originalTitle": "ORCHESTRA",
+      "releaseDate": null,
+      "releaseText": "2027年3月配送予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "$68（Deluxe）",
+      "publisher": "Board Game Bureau",
+      "players": "1～4人",
+      "playTime": "約120分",
+      "genres": [
+        "ワーカープレイスメント"
+      ],
+      "designer": null,
+      "needsCheck": false,
+      "sourceName": "Board Game Sorted",
+      "sourceUrl": "https://boardgamesorted.co.uk/crowdfunding/",
+      "pageUrl": "https://bodoge-db.com/#game-255"
+    },
+    {
+      "title": "Todai-ji",
+      "originalTitle": "Todai-ji",
+      "releaseDate": null,
+      "releaseText": "2027年9月配送予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "€29.95～（Early Pledge）",
+      "publisher": "Giochix",
+      "players": "1～4人",
+      "playTime": "30～60分",
+      "genres": [
+        "ワーカープレイスメント",
+        "資源管理"
+      ],
+      "designer": "Michele Quondam",
+      "needsCheck": false,
+      "sourceName": "Backseat Gamer",
+      "sourceUrl": "https://www.backseatgamer.com/news/todai-ji-build-naras-great-temple-on-gamefound-from-29-dec",
+      "pageUrl": "https://bodoge-db.com/#game-256"
+    },
+    {
+      "title": "Dicey Devices: Mad Ambition",
+      "originalTitle": "Dicey Devices: Mad Ambition",
+      "releaseDate": null,
+      "releaseText": "2027年1～2月配送開始予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": null,
+      "publisher": "Origami Whale Games",
+      "players": "1～4人",
+      "playTime": "45～90分",
+      "genres": [
+        "拡大再生産",
+        "タブロー構築",
+        "セットコレクション"
+      ],
+      "designer": null,
+      "needsCheck": false,
+      "sourceName": "Gamefound（Origami Whale Games公式キャンペーン）",
+      "sourceUrl": "https://gamefound.com:443/fr/projects/origami-whale-games/dicey-devices-mad-ambition?ref=explore",
+      "pageUrl": "https://bodoge-db.com/#game-257"
+    },
+    {
+      "title": "ANTS",
+      "originalTitle": "ANTS",
+      "releaseDate": null,
+      "releaseText": "2026年発売（北米版）",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "$69.99",
+      "publisher": "Cranio Creations / Capstone Games",
+      "players": "2～4人",
+      "playTime": "90分",
+      "genres": [
+        "ワーカープレイスメント",
+        "拡大再生産",
+        "タイル配置"
+      ],
+      "designer": "Renato Ciervo, Andrea Robbiani",
+      "needsCheck": false,
+      "sourceName": "Level One Game Shop",
+      "sourceUrl": "https://levelonegameshop.com/products/ants?utm_content=Facebook_UA&utm_source=facebook&variant=48947174441192",
+      "pageUrl": "https://bodoge-db.com/#game-258"
+    },
+    {
+      "title": "Covenant",
+      "originalTitle": "Covenant",
+      "releaseDate": null,
+      "releaseText": "2026年発売",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "€72.83",
+      "publisher": "Devir",
+      "players": "1～4人",
+      "playTime": "約100分",
+      "genres": [
+        "ワーカープレイスメント",
+        "拡大再生産"
+      ],
+      "designer": "Germán P. Millán",
+      "needsCheck": false,
+      "sourceName": "boardgame.tips",
+      "sourceUrl": "https://boardgame.tips/covenant",
+      "pageUrl": "https://bodoge-db.com/#game-259"
+    },
+    {
+      "title": "Moon Colony Bloodbath",
+      "originalTitle": "Moon Colony Bloodbath",
+      "releaseDate": null,
+      "releaseText": "2026年発売",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "€35.90",
+      "publisher": "Rio Grande Games",
+      "players": "1～5人",
+      "playTime": "45～90分",
+      "genres": [
+        "拡大再生産",
+        "タブロー構築"
+      ],
+      "designer": "Donald X. Vaccarino",
+      "needsCheck": false,
+      "sourceName": "boardgame.tips",
+      "sourceUrl": "https://boardgame.tips/moon-colony-bloodbath",
+      "pageUrl": "https://bodoge-db.com/#game-260"
+    },
+    {
+      "title": "Duel of Meloch",
+      "originalTitle": "Duel of Meloch",
+      "releaseDate": null,
+      "releaseText": "2026年発売",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "£39.00",
+      "publisher": "Stonemaier Games",
+      "players": "1～2人",
+      "playTime": "約45分",
+      "genres": [
+        "ワーカープレイスメント",
+        "拡大再生産"
+      ],
+      "designer": "Jamey Stegmaier",
+      "needsCheck": false,
+      "sourceName": "Stonemaier Games公式ストア（欧州）",
+      "sourceUrl": "https://europe.stonemaiergames.com/products/duel-of-meloch",
+      "pageUrl": "https://bodoge-db.com/#game-261"
+    },
+    {
+      "title": "ソーサリアン・ザ・ボードゲーム",
+      "originalTitle": "Sorcerian: The Board Game",
+      "releaseDate": null,
+      "releaseText": "2027年1月予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "日本発売",
+      "priceText": "7,040円（税込）",
+      "publisher": "日本ファルコム",
+      "players": "2～4人",
+      "playTime": "約30分",
+      "genres": [
+        "タイル配置"
+      ],
+      "designer": null,
+      "needsCheck": false,
+      "sourceName": "4Gamer.net",
+      "sourceUrl": "https://www.4gamer.net/games/999/G999905/20261224034/",
+      "pageUrl": "https://bodoge-db.com/#game-262"
+    },
+    {
+      "title": "Traitors Aboard: One Piece",
+      "originalTitle": "Traitors Aboard: One Piece",
+      "releaseDate": null,
+      "releaseText": "2026年発売",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "€28.91",
+      "publisher": "SAVANA",
+      "players": "3～8人",
+      "playTime": "約20分",
+      "genres": [
+        "正体隠匿",
+        "ブラフ"
+      ],
+      "designer": null,
+      "needsCheck": false,
+      "sourceName": "boardgame.tips",
+      "sourceUrl": "https://boardgame.tips/traitors-aboard-one-piece",
+      "pageUrl": "https://bodoge-db.com/#game-263"
     }
   ]
 }
