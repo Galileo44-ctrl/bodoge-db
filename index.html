@@ -66,6 +66,8 @@ h1{font-size:1.5rem;line-height:1.4}
 #filterpanel{display:flex;flex-wrap:wrap;gap:10px;padding:10px 0}
 #filterpanel label{font-size:.85rem;color:var(--muted);display:flex;flex-direction:column;gap:4px;flex:1 1 150px;min-width:0}
 #filterpanel select{width:100%;min-width:0;max-width:100%;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+#filterpanel .check-row{display:flex;align-items:center;gap:8px;min-height:37px;color:var(--ink);font-size:.95rem;cursor:pointer}
+#filterpanel .check-row input[type="checkbox"]{width:18px;height:18px;margin:0;flex:none;accent-color:var(--accent);cursor:pointer}
 .group{margin-top:28px;scroll-margin-top:110px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
 .card h3{margin:6px 0}
@@ -156,7 +158,7 @@ button:active{transform:scale(.97)}
 <label>ジャンル<select id="f-genre"></select></label>
 <label>出版元<select id="f-pub"></select></label>
 <label>デザイナー<select id="f-designer"></select></label>
-<label>表示<input type="checkbox" id="onlycheck"> 要確認のみ</label>
+<label>表示<span class="check-row"><input type="checkbox" id="onlycheck">要確認のみ</span></label>
 <button id="reset" type="button">リセット</button>
 </div>
 <p id="count"></p>
