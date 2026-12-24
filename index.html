@@ -42,6 +42,7 @@ h1{font-size:1.5rem;line-height:1.4}
 .cal-subscribe p{margin:6px 0;color:var(--muted);font-size:.92rem}
 .cal-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .cal-btns .stat-btn{border-color:var(--accent);color:var(--accent);font-weight:600}
+.cal-subscribe .cal-fallback{border:1px solid var(--amber-line);background:var(--amber-bg);color:var(--amber-ink);border-radius:10px;padding:8px 10px}
 .stat-btn{text-decoration:none;display:inline-block;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:.95rem;cursor:pointer}
 .stat-btn b{font-size:1.15rem;margin-right:4px}
 .stat-check{background:var(--amber-bg);color:var(--amber-ink);border-color:var(--amber-line)}
@@ -134,10 +135,12 @@ button:active{transform:scale(.97)}
 <h2>発売日カレンダーを購読する</h2>
 <p>日本発売・発売日確定の48タイトルを、お使いのカレンダーアプリで購読できます。発売日の変更は自動で反映されます（反映のタイミングはカレンダーアプリ側の仕様によります）。</p>
 <div class="cal-btns">
-<a class="stat-btn" href="webcal://bodoge-db.com/releases.ics" data-goatcounter-click="ics-subscribe-webcal" data-goatcounter-title="発売日カレンダー購読（webcal）">カレンダーアプリで購読</a>
+<a class="stat-btn" id="ics-webcal" href="webcal://bodoge-db.com/releases.ics" data-goatcounter-click="ics-subscribe-webcal" data-goatcounter-title="発売日カレンダー購読（webcal）">カレンダーアプリで購読</a>
 <a class="stat-btn" href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Fbodoge-db.com%2Freleases.ics" rel="noopener" target="_blank" data-goatcounter-click="ics-subscribe-google" data-goatcounter-title="発売日カレンダー購読（Google）">Googleカレンダーに追加</a>
 <button class="stat-btn" type="button" id="ics-copy" data-goatcounter-click="ics-copy-url" data-goatcounter-title="発売日カレンダーURLコピー">購読URLをコピー</button>
 </div>
+<p>Androidでは、webcal形式に対応するアプリがない場合、「カレンダーアプリで購読」を押しても何も起きないことがあります。その場合は上の「購読URLをコピー」からURLをコピーし、パソコンのGoogleカレンダーなど、URLで追加できるカレンダーへ貼ってください。</p>
+<p class="cal-fallback" id="ics-webcal-fallback" role="status" hidden>カレンダーアプリが開かなかった場合は、この端末に対応アプリがない可能性があります。「購読URLをコピー」を押して、URLで追加できるカレンダー（パソコンのGoogleカレンダーなど）へ貼ってください。</p>
 <p>購読URL：https://bodoge-db.com/releases.ics</p>
 <p>Googleカレンダーの場合は、スマホアプリからは購読できません。パソコンのブラウザでGoogleカレンダーを開き、「他のカレンダー」の＋から「URLで追加」を選び、上の購読URLを貼ってください。追加後はスマホアプリのメニューでこのカレンダーにチェックが入り、設定で同期がオンになっているかご確認ください。Google側の読み取りは数時間〜24時間程度かかる場合があります。反映確認の目安：直近の予定は2026年12月25日「ゴールデンカムイ ヒグマのスープ 発売」です。</p>
 </section>
@@ -357,6 +360,23 @@ if (icsCopy) icsCopy.addEventListener("click", async () => {
     window.prompt("購読URLをコピーしてください", url);
   }
   setTimeout(() => { icsCopy.textContent = "購読URLをコピー"; }, 2500);
+});
+// webcal対応アプリがない端末（Androidで多い）では押しても無反応になるため、
+// アプリへ切り替わらなかった場合にURLコピーへの誘導を表示する
+const icsWebcal = document.getElementById("ics-webcal");
+const icsFallback = document.getElementById("ics-webcal-fallback");
+if (icsWebcal && icsFallback) icsWebcal.addEventListener("click", () => {
+  let switched = false;
+  const mark = () => { switched = true; };
+  document.addEventListener("visibilitychange", mark, {once: true});
+  window.addEventListener("pagehide", mark, {once: true});
+  window.addEventListener("blur", mark, {once: true});
+  setTimeout(() => {
+    document.removeEventListener("visibilitychange", mark);
+    window.removeEventListener("pagehide", mark);
+    window.removeEventListener("blur", mark);
+    if (!switched && !document.hidden) icsFallback.hidden = false;
+  }, 1600);
 });
 </script>
 </main>
