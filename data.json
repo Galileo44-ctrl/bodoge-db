@@ -4,7 +4,7 @@
   "url": "https://bodoge-db.com/",
   "calendarUrl": "https://bodoge-db.com/releases.ics",
   "language": "ja",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "count": 264,
   "notes": [
     "needsCheck=true は情報源間で記載が異なる、または未確定の項目を含むタイトル。購入・引用前に sourceUrl 先で最新情報を確認すること。",
@@ -264,7 +264,7 @@
       "needsCheck": false,
       "sourceName": "アークライト公式",
       "sourceUrl": "https://arclightgames.jp/product/167ntp/",
-      "pageUrl": "https://bodoge-db.com/#game-11"
+      "pageUrl": "https://bodoge-db.com/games/aeons-end-shattered-dreams/"
     },
     {
       "title": "遺失物統轄機構 ボードゲーム ルーム・アフター・ルーム",
@@ -305,7 +305,7 @@
       "needsCheck": false,
       "sourceName": "Gamer",
       "sourceUrl": "https://www.gamer.ne.jp/news/202612140017/",
-      "pageUrl": "https://bodoge-db.com/#game-13"
+      "pageUrl": "https://bodoge-db.com/games/malum/"
     },
     {
       "title": "Rocket Rollout",
