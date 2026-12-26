@@ -5,7 +5,7 @@
   "calendarUrl": "https://bodoge-db.com/releases.ics",
   "language": "ja",
   "updatedAt": "2026-12-26",
-  "count": 274,
+  "count": 284,
   "notes": [
     "needsCheck=true は情報源間で記載が異なる、または未確定の項目を含むタイトル。購入・引用前に sourceUrl 先で最新情報を確認すること。",
     "priceText は情報源の価格表記そのまま。外貨表記の日本円換算はサイト本体を参照。",
@@ -3412,9 +3412,9 @@
         "ダンジョン探索"
       ],
       "designer": null,
-      "needsCheck": false,
-      "sourceName": "ICv2",
-      "sourceUrl": "https://icv2.com/articles/news/view/63859/paper-fort-games-will-release-the-cult-lamb-the-board-game",
+      "needsCheck": true,
+      "sourceName": "Coop Board Games",
+      "sourceUrl": "https://coopboardgames.com/news/cult-of-the-lamb-board-game-retail-release-moves-to-august-2027/",
       "pageUrl": "https://bodoge-db.com/#game-161"
     },
     {
@@ -5840,6 +5840,222 @@
       "sourceName": "BROAD｜ボードゲームマガジン",
       "sourceUrl": "https://broad.tokyo/newgames/%e3%82%b5%e3%83%bc%e3%82%ab%e3%82%b9%e3%83%bb%e3%83%9e%e3%82%ad%e3%82%b7%e3%83%9e%e3%82%b9",
       "pageUrl": "https://bodoge-db.com/#game-273"
+    },
+    {
+      "title": "Lavandula",
+      "originalTitle": "Lavandula",
+      "releaseDate": null,
+      "releaseText": "2027年7月配送予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "37～60ユーロ（Kickstarterプレッジ）",
+      "publisher": "Whales Entertainment",
+      "players": "2～4人",
+      "playTime": "約45分",
+      "genres": [
+        "ワーカープレイスメント",
+        "ロンデル",
+        "資源管理"
+      ],
+      "designer": "Dylan D. Phillips",
+      "needsCheck": false,
+      "sourceName": "Giochi sul Nostro Tavolo",
+      "sourceUrl": "https://www.giochisulnostrotavolo.it/en/2026/11/26/the-lookout-26-november-26/",
+      "pageUrl": "https://bodoge-db.com/#game-274"
+    },
+    {
+      "title": "Zoo Tycoon: The Board Game – Dinosaur Digs",
+      "originalTitle": "Zoo Tycoon: The Board Game – Dinosaur Digs",
+      "releaseDate": null,
+      "releaseText": "2027年7月配送開始予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "85スイスフラン（通常版）／109スイスフラン（デラックス版）",
+      "publisher": "Treecer（Treeceratops）",
+      "players": "1～4人",
+      "playTime": null,
+      "genres": [
+        "ワーカープレイスメント",
+        "タイル配置",
+        "拡大再生産"
+      ],
+      "designer": null,
+      "needsCheck": false,
+      "sourceName": "Playiro",
+      "sourceUrl": "https://www.playiro.com/news/zoo-tycoon-dinosaur-digs-kickstarter-launch",
+      "pageUrl": "https://bodoge-db.com/#game-275"
+    },
+    {
+      "title": "Tofu Shifu: Masters of Spices",
+      "originalTitle": "Tofu Shifu: Masters of Spices",
+      "releaseDate": null,
+      "releaseText": "2027年予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "日本発売",
+      "priceText": null,
+      "publisher": "Ayi Boardgame Craft（阿怡手作）",
+      "players": "1～4人",
+      "playTime": "45～90分",
+      "genres": [
+        "ワーカープレイスメント",
+        "デッキ構築",
+        "拡大再生産"
+      ],
+      "designer": null,
+      "needsCheck": false,
+      "sourceName": "BoardGameVideo",
+      "sourceUrl": "https://www.boardgamevideo.com/games/480375-tofu-shifu-masters-of-spices",
+      "pageUrl": "https://bodoge-db.com/#game-276"
+    },
+    {
+      "title": "Compania",
+      "originalTitle": "Compania",
+      "releaseDate": null,
+      "releaseText": "2026年発売（英語版）",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "64.99ユーロ",
+      "publisher": "Level 99 Games",
+      "players": "1～6人",
+      "playTime": "60～90分",
+      "genres": [
+        "ワーカープレイスメント",
+        "拡大再生産",
+        "オークション"
+      ],
+      "designer": "Yog Akase（赤瀬よぐ）",
+      "needsCheck": false,
+      "sourceName": "FroGames",
+      "sourceUrl": "https://frogames.it/en/products/compania?srsltid=AfmBOorKELABPY1uUZ444ety6JMww__YYrbM-iQdoI35oOJILdlwmMiB",
+      "pageUrl": "https://bodoge-db.com/#game-277"
+    },
+    {
+      "title": "Bean to Bar",
+      "originalTitle": "Bean to Bar",
+      "releaseDate": null,
+      "releaseText": "2026年発売（ドイツ語版）",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "55.95ユーロ（ドイツ語版）",
+      "publisher": "Spielefaible（日本版：analog lunchbox）",
+      "players": "2～4人",
+      "playTime": "90～180分",
+      "genres": [
+        "ワーカープレイスメント",
+        "タイル配置",
+        "資源管理"
+      ],
+      "designer": "Masaki Suga（須賀正樹）",
+      "needsCheck": false,
+      "sourceName": "FroGames",
+      "sourceUrl": "https://frogames.business/en/products/scheda-bean-to-bar",
+      "pageUrl": "https://bodoge-db.com/#game-278"
+    },
+    {
+      "title": "Mercurial: Alchemia",
+      "originalTitle": "Mercurial: Alchemia",
+      "releaseDate": null,
+      "releaseText": "2026年配送（クラウドファンディング分）",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": null,
+      "publisher": "Hyperlixir",
+      "players": "1～4人",
+      "playTime": "約105分",
+      "genres": [
+        "ワーカープレイスメント",
+        "デッキ構築",
+        "拡大再生産"
+      ],
+      "designer": "David Goh",
+      "needsCheck": false,
+      "sourceName": "Gamefound（Hyperlixir公式）",
+      "sourceUrl": "https://gamefound.com/en/projects/hyperlixir/mercurial-alchemia/updates/6",
+      "pageUrl": "https://bodoge-db.com/#game-279"
+    },
+    {
+      "title": "The Lord of the Rings: Ascension",
+      "originalTitle": "The Lord of the Rings: Ascension",
+      "releaseDate": null,
+      "releaseText": "2027年12月配送予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "各60ドル／三部作バンドル150ドル",
+      "publisher": "Stone Blade Entertainment",
+      "players": "1～4人",
+      "playTime": null,
+      "genres": [
+        "デッキ構築",
+        "拡大再生産"
+      ],
+      "designer": null,
+      "needsCheck": false,
+      "sourceName": "Screen Rant",
+      "sourceUrl": "https://screenrant.com/lord-of-the-rings-ascension-two-towers-2027",
+      "pageUrl": "https://bodoge-db.com/#game-280"
+    },
+    {
+      "title": "Party House: The Deckbuilding Game",
+      "originalTitle": "Party House: The Deckbuilding Game",
+      "releaseDate": null,
+      "releaseText": "2027年6月配送予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": null,
+      "publisher": "Bitewing Games",
+      "players": "最大4人",
+      "playTime": "約60分",
+      "genres": [
+        "デッキ構築",
+        "拡大再生産"
+      ],
+      "designer": "Jon Perry",
+      "needsCheck": false,
+      "sourceName": "Polygon",
+      "sourceUrl": "https://www.polygon.com/baba-is-you-party-house-board-games",
+      "pageUrl": "https://bodoge-db.com/#game-281"
+    },
+    {
+      "title": "Baba Is You: The Board Game",
+      "originalTitle": "Baba Is You: The Board Game",
+      "releaseDate": null,
+      "releaseText": "2027年6月予定",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "49.99ユーロ（暫定）",
+      "publisher": "Bitewing Games",
+      "players": "2人",
+      "playTime": "約45分",
+      "genres": [
+        "パズル",
+        "タイル配置"
+      ],
+      "designer": "Peter C. Hayward、Arvi Teikari",
+      "needsCheck": false,
+      "sourceName": "FroGames",
+      "sourceUrl": "https://frogames.it/en/collections/nuovi-arrivi-1/products/baba-is-you-the-board-game",
+      "pageUrl": "https://bodoge-db.com/#game-282"
+    },
+    {
+      "title": "Forbidden Legacy",
+      "originalTitle": "Forbidden Legacy",
+      "releaseDate": null,
+      "releaseText": "2026年発売",
+      "releaseStatus": "発売時期のみ・未定",
+      "releaseRegion": "海外発売",
+      "priceText": "49.99ドル",
+      "publisher": "Gamewright",
+      "players": "2～5人",
+      "playTime": "約30分",
+      "genres": [
+        "協力",
+        "レガシー"
+      ],
+      "designer": "Matt Leacock、Rob Daviau",
+      "needsCheck": false,
+      "sourceName": "Buffalo Games（公式）",
+      "sourceUrl": "https://www.buffalogames.com/products/forbidden-legacy-board-game-legacy-adventure-game-for-families-teens-adults",
+      "pageUrl": "https://bodoge-db.com/#game-283"
     }
   ]
 }
