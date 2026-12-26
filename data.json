@@ -4,7 +4,7 @@
   "url": "https://bodoge-db.com/",
   "calendarUrl": "https://bodoge-db.com/releases.ics",
   "language": "ja",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "count": 274,
   "notes": [
     "needsCheck=true は情報源間で記載が異なる、または未確定の項目を含むタイトル。購入・引用前に sourceUrl 先で最新情報を確認すること。",
@@ -13,28 +13,6 @@
     "各ゲームタイトルは権利者の商標・作品名。本サイトは非公式であり、権利者とは関係ありません。"
   ],
   "games": [
-    {
-      "title": "ゴールデンカムイ ヒグマのスープ",
-      "originalTitle": null,
-      "releaseDate": "2026-12-25",
-      "releaseText": "2026年12月25日発売予定",
-      "releaseStatus": "発売予定（日付確定）",
-      "releaseRegion": "日本発売",
-      "priceText": "4,400円（税込）",
-      "publisher": "集英社／集英社ゲームズ",
-      "players": "2人～",
-      "playTime": "5分～",
-      "genres": [
-        "推理",
-        "クイズ",
-        "カードゲーム"
-      ],
-      "designer": null,
-      "needsCheck": false,
-      "sourceName": "gamebiz",
-      "sourceUrl": "https://gamebiz.jp/news/436144",
-      "pageUrl": "https://bodoge-db.com/#game-0"
-    },
     {
       "title": "Zoo Vadis",
       "originalTitle": "Zoo Vadis",
@@ -138,7 +116,7 @@
       "needsCheck": false,
       "sourceName": "BROAD｜ボードゲームマガジン",
       "sourceUrl": "https://broad.tokyo/newgames/%e3%82%b5%e3%83%bc%e3%82%ab%e3%82%b9%e3%83%bb%e3%83%9e%e3%82%ad%e3%82%b7%e3%83%9e%e3%82%b9",
-      "pageUrl": "https://bodoge-db.com/#game-5"
+      "pageUrl": "https://bodoge-db.com/#game-4"
     },
     {
       "title": "ヴォイニッチ・パズル ～古文書の秘密～",
@@ -199,7 +177,7 @@
       "needsCheck": true,
       "sourceName": "ICv2",
       "sourceUrl": "https://icv2.com/articles/news/view/64008/ranma-1-2-the-board-game-heads-retail",
-      "pageUrl": "https://bodoge-db.com/#game-8"
+      "pageUrl": "https://bodoge-db.com/#game-7"
     },
     {
       "title": "ファンタジータイルズ",
@@ -219,7 +197,7 @@
       "needsCheck": false,
       "sourceName": "Backseat Gamer",
       "sourceUrl": "https://www.backseatgamer.com/news/fantasy-tiles-play-azul-studios-next-game-on-bga-first",
-      "pageUrl": "https://bodoge-db.com/#game-9"
+      "pageUrl": "https://bodoge-db.com/#game-8"
     },
     {
       "title": "イーオンズ・エンド拡張 荒野へ",
@@ -390,7 +368,7 @@
       "needsCheck": false,
       "sourceName": "Essential Japan",
       "sourceUrl": "https://essential-japan.com/news/square-enix-reveals-new-official-final-fantasy-chocobo-board-game-ahead-of-2027-release/",
-      "pageUrl": "https://bodoge-db.com/#game-17"
+      "pageUrl": "https://bodoge-db.com/#game-16"
     },
     {
       "title": "Gather: An Everdell Card Game",
@@ -412,6 +390,28 @@
       "needsCheck": false,
       "sourceName": "PHD Games",
       "sourceUrl": "https://www.phdgames.com/2026/11/25/everdell-journeys-gather-tycoon-games/",
+      "pageUrl": "https://bodoge-db.com/#game-17"
+    },
+    {
+      "title": "ゴールデンカムイ ヒグマのスープ",
+      "originalTitle": null,
+      "releaseDate": "2026-12-25",
+      "releaseText": "2026年12月25日発売予定",
+      "releaseStatus": "発売済み",
+      "releaseRegion": "日本発売",
+      "priceText": "4,400円（税込）",
+      "publisher": "集英社／集英社ゲームズ",
+      "players": "2人～",
+      "playTime": "5分～",
+      "genres": [
+        "推理",
+        "クイズ",
+        "カードゲーム"
+      ],
+      "designer": null,
+      "needsCheck": false,
+      "sourceName": "gamebiz",
+      "sourceUrl": "https://gamebiz.jp/news/436144",
       "pageUrl": "https://bodoge-db.com/#game-18"
     },
     {
