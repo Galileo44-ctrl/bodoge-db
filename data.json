@@ -4,7 +4,7 @@
   "url": "https://bodoge-db.com/",
   "calendarUrl": "https://bodoge-db.com/releases.ics",
   "language": "ja",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "count": 284,
   "notes": [
     "needsCheck=true は情報源間で記載が異なる、または未確定の項目を含むタイトル。購入・引用前に sourceUrl 先で最新情報を確認すること。",
@@ -557,7 +557,7 @@
       "needsCheck": false,
       "sourceName": "JELLY JELLY GAMES",
       "sourceUrl": "https://jelly2games.com/usogirai",
-      "pageUrl": "https://bodoge-db.com/#game-25"
+      "pageUrl": "https://bodoge-db.com/games/usogirai/"
     },
     {
       "title": "グリーンウッド",
@@ -661,7 +661,7 @@
       "needsCheck": false,
       "sourceName": "ホビージャパン公式",
       "sourceUrl": "https://hobbyjapan.games/kano/",
-      "pageUrl": "https://bodoge-db.com/#game-30"
+      "pageUrl": "https://bodoge-db.com/games/kano/"
     },
     {
       "title": "ベラヴィスタ",
