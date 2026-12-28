@@ -11,6 +11,21 @@ X-PUBLISHED-TTL:PT24H
 X-WR-CALDESC:日本発売・発売日確定のボードゲーム新作の
  発売日カレンダー。bodoge-db.com が毎日更新します。
 BEGIN:VEVENT
+UID:adecc6f6ee5de9434b850b12ea2c9e14@bodoge-db.com
+DTSTAMP:20261227T150000Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:ボヘミアンズ ～流浪する魂～ 発売
+DESCRIPTION:『ボヘミアンズ ～流浪する魂～』の発売日で
+ す。\n出版元：CMON JAPAN\n価格：6\,600円（税込）\n人数：1
+ ～4人\nプレイ時間：45～60分\n情報源：https://cmonjapan.shop/
+ en\nボードゲーム新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-78
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
 UID:e0df8eeade722c8f813340b2a373b88c@bodoge-db.com
 DTSTAMP:20261227T150000Z
 DTSTART;VALUE=DATE:20260702
@@ -21,7 +36,22 @@ DESCRIPTION:『エレメンティカ』の発売日です。\n出版元：1
  レイ時間：60～100分\n情報源：https://www.yodobashi.com/product/
  100000001009944686/\nボードゲーム新作データベース：https://
  bodoge-db.com/
-URL:https://bodoge-db.com/#game-74
+URL:https://bodoge-db.com/#game-76
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:ボードゲーム,発売日
+END:VEVENT
+BEGIN:VEVENT
+UID:7ceab8cfc43e9d7f6fc71d394450a62e@bodoge-db.com
+DTSTAMP:20261227T150000Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:メンネフェル 発売
+DESCRIPTION:『メンネフェル』の発売日です。\n出版元：CMON
+  JAPAN\n価格：11\,000円（税込）\n人数：1～4人\nプレイ時
+ 間：60～120分\n情報源：https://cmonjapan.shop/en\nボードゲー
+ ム新作データベース：https://bodoge-db.com/
+URL:https://bodoge-db.com/#game-75
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -36,7 +66,7 @@ DESCRIPTION:『リコール』の発売日です。\n出版元：ホビー
  ジャパン\n価格：14\,300円\n人数：1～4人\nプレイ時間：90
  分\n情報源：https://www.oricon.co.jp/article/3325426/\nボードゲ
  ーム新作データベース：https://bodoge-db.com/
-URL:https://bodoge-db.com/#game-71
+URL:https://bodoge-db.com/#game-72
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -51,7 +81,7 @@ DESCRIPTION:『DUAL LIFE』の発売日です。\n出版元：Ponyoc Games\
  n価格：4\,000円\n人数：4人\n情報源：https://gamemarket.jp/game
  /188778\nボードゲーム新作データベース：https://bodoge-db.co
  m/
-URL:https://bodoge-db.com/#game-65
+URL:https://bodoge-db.com/#game-66
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -65,7 +95,7 @@ SUMMARY:ぼくをあててね 発売
 DESCRIPTION:『ぼくをあててね』の発売日です。\n出版元：O
  n bOARd\n価格：1\,500円\n情報源：https://gamemarket.jp/game/189052
  \nボードゲーム新作データベース：https://bodoge-db.com/
-URL:https://bodoge-db.com/#game-66
+URL:https://bodoge-db.com/#game-67
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -80,7 +110,7 @@ DESCRIPTION:『ドナウのしずく』の発売日です。\n出版元：H
  ead Quarter Games\n価格：8\,000円\n人数：2～4人\nプレイ時間
  ：90～120分\n情報源：https://hqgamesjp.com/blog\nボードゲーム
  新作データベース：https://bodoge-db.com/
-URL:https://bodoge-db.com/#game-64
+URL:https://bodoge-db.com/#game-65
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -95,7 +125,7 @@ DESCRIPTION:『百択島サバイバルクラフト』の発売日です。
  \n出版元：よぐゲーム\n価格：2\,000円\n人数：3～6人\nプ
  レイ時間：40～60分\n情報源：https://gamemarket.jp/game/189120\n
  ボードゲーム新作データベース：https://bodoge-db.com/
-URL:https://bodoge-db.com/#game-63
+URL:https://bodoge-db.com/#game-64
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -111,7 +141,7 @@ DESCRIPTION:『マジカルインサイダー』の発売日です。\n出
  ：3～8人\nプレイ時間：約15分\n情報源：https://oinkgames.com
  /ja/games/analog/insider-magic/\nボードゲーム新作データベー
  ス：https://bodoge-db.com/
-URL:https://bodoge-db.com/#game-59
+URL:https://bodoge-db.com/#game-60
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -127,7 +157,7 @@ DESCRIPTION:『ハーモニーズ：クレッシェンド 日本語版』
  円\n人数：1〜4人\nプレイ時間：30分\n情報源：https://shopp
  ing.jreast.co.jp/products/detail/s248/s248-3558387009491\nボードゲー
  ム新作データベース：https://bodoge-db.com/
-URL:https://bodoge-db.com/#game-54
+URL:https://bodoge-db.com/#game-55
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -143,7 +173,7 @@ DESCRIPTION:『ワイン＆チーズ 日本語版』の発売日です。\n
  レイ時間：45〜75分\n情報源：https://www.yodobashi.com/product/1
  00000001010253187/\nボードゲーム新作データベース：https://b
  odoge-db.com/
-URL:https://bodoge-db.com/#game-53
+URL:https://bodoge-db.com/#game-54
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -159,7 +189,7 @@ DESCRIPTION:『ど平民』の発売日です。\n出版元：高橋書店\
  ～20分\n情報源：https://prtimes.jp/main/html/rd/p/000005212.00000367
  0.html\nボードゲーム新作データベース：https://bodoge-db.com
  /
-URL:https://bodoge-db.com/#game-52
+URL:https://bodoge-db.com/#game-53
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -176,7 +206,7 @@ DESCRIPTION:『ファイナルファンタジーVII 神羅ビルを登れ
  30分\n情報源：https://www.mapion.co.jp/news/release/000000338.0001287
  34-all/\nボードゲーム新作データベース：https://bodoge-db.co
  m/
-URL:https://bodoge-db.com/#game-51
+URL:https://bodoge-db.com/#game-52
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -192,7 +222,7 @@ DESCRIPTION:『テサウロス』の発売日です。\n出版元：テン
  nプレイ時間：45～180分\n情報源：https://tendaysgames.shop/?pid
  =194099777\nボードゲーム新作データベース：https://bodoge-db
  .com/
-URL:https://bodoge-db.com/#game-50
+URL:https://bodoge-db.com/#game-51
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -208,7 +238,7 @@ DESCRIPTION:『お前、もしかしてロケット団？』の発売日で
  ）\n人数：4～6人\nプレイ時間：30分～\n情報源：https://ne
  ws.denfaminicogamer.jp/news/2611123i\nボードゲーム新作データベ
  ース：https://bodoge-db.com/
-URL:https://bodoge-db.com/#game-49
+URL:https://bodoge-db.com/#game-50
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -223,7 +253,7 @@ DESCRIPTION:『インポスターパーティー（第二版）』の発売
  日です。\n出版元：UNPOT Game Lab\n価格：2\,750円（税込）\n
  情報源：https://boardgame-jp.com/inposter-party/\nボードゲーム
  新作データベース：https://bodoge-db.com/
-URL:https://bodoge-db.com/#game-48
+URL:https://bodoge-db.com/#game-49
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:ボードゲーム,発売日
@@ -670,9 +700,9 @@ DTEND;VALUE=DATE:20270126
 SUMMARY:ホビットの冒険 ゆきて帰りし物語 発売
 DESCRIPTION:『ホビットの冒険 ゆきて帰りし物語』の発売
  日です。\n出版元：CMONジャパン\n価格：5\,500円（税込）
- \n人数：1～4人\nプレイ時間：30分\n情報源：https://bsky.app
- /profile/cmonjapan.bsky.social/post/3n5cledqozq2n\nボードゲーム新
- 作データベース：https://bodoge-db.com/
+ \n人数：1～4人\nプレイ時間：30分\n情報源：https://cmonjapa
+ n.shop/en\nボードゲーム新作データベース：https://bodoge-db.
+ com/
 URL:https://bodoge-db.com/#game-6
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -687,8 +717,8 @@ SUMMARY:ヴォイニッチ・パズル ～古文書の秘密～ 発売
 DESCRIPTION:『ヴォイニッチ・パズル ～古文書の秘密～』
  の発売日です。\n出版元：CMONジャパン\n価格：9\,900円（
  税込）\n人数：1～4人\nプレイ時間：90～120分\n情報源：h
- ttps://bsky.app/profile/cmonjapan.bsky.social/post/3n5iaioolj222\nボー
- ドゲーム新作データベース：https://bodoge-db.com/
+ ttps://cmonjapan.shop/en\nボードゲーム新作データベース：htt
+ ps://bodoge-db.com/
 URL:https://bodoge-db.com/games/the-voynich-puzzle/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
