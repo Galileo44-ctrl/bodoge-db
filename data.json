@@ -539,6 +539,27 @@
       "pageUrl": "https://bodoge-db.com/#game-24"
     },
     {
+      "title": "ボムバスターズ プロキット",
+      "originalTitle": "Bomb Busters: The Pro Kit",
+      "releaseDate": "2026-12-18",
+      "releaseText": "2026年12月18日発売（ゲームマーケット2026秋で先行販売）",
+      "releaseStatus": "発売済み",
+      "releaseRegion": "日本発売",
+      "priceText": "5,500円（税込）",
+      "publisher": "Engames",
+      "players": "2〜5人",
+      "playTime": "20〜30分",
+      "genres": [
+        "協力",
+        "拡張"
+      ],
+      "designer": "林尚志",
+      "needsCheck": false,
+      "sourceName": "Engames公式ショップ",
+      "sourceUrl": "https://www.engames-s.com/product/4229",
+      "pageUrl": "https://bodoge-db.com/#game-25"
+    },
+    {
       "title": "ドラゴンクエスト モンスターしょうぎ Let's catch monsters！",
       "originalTitle": null,
       "releaseDate": "2026-12-18",
@@ -557,7 +578,7 @@
       "needsCheck": false,
       "sourceName": "ヨドバシ.com",
       "sourceUrl": "https://www.yodobashi.com/product/100000001010019400/",
-      "pageUrl": "https://bodoge-db.com/#game-25"
+      "pageUrl": "https://bodoge-db.com/#game-26"
     },
     {
       "title": "レイルウェイ・ポーター 拡張セット：新たな旅路",
@@ -600,7 +621,27 @@
       "needsCheck": false,
       "sourceName": "Table Games in the World",
       "sourceUrl": "https://tgiw.info/2026/12/fossiliumj.html",
-      "pageUrl": "https://bodoge-db.com/#game-27"
+      "pageUrl": "https://bodoge-db.com/#game-28"
+    },
+    {
+      "title": "キャントウィン",
+      "originalTitle": "Can't Win",
+      "releaseDate": "2026-12-17",
+      "releaseText": "2026年12月17日再入荷（再販。初版は2026年6月26日発売）",
+      "releaseStatus": "発売済み",
+      "releaseRegion": "日本発売",
+      "priceText": "2,750円",
+      "publisher": "Engames",
+      "players": "3〜4人",
+      "playTime": "30〜45分",
+      "genres": [
+        "トリックテイキング"
+      ],
+      "designer": "新澤大樹",
+      "needsCheck": false,
+      "sourceName": "ボードウォーク",
+      "sourceUrl": "https://www.boardwalk.co.jp/iogm/",
+      "pageUrl": "https://bodoge-db.com/#game-29"
     },
     {
       "title": "ウソぎらい",
@@ -704,7 +745,7 @@
       "needsCheck": false,
       "sourceName": "PR TIMES（株式会社ジーピーのプレスリリース）",
       "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000090.000051468.html",
-      "pageUrl": "https://bodoge-db.com/#game-32"
+      "pageUrl": "https://bodoge-db.com/#game-34"
     },
     {
       "title": "狩野",
@@ -765,7 +806,7 @@
       "needsCheck": false,
       "sourceName": "イエローサブマリン",
       "sourceUrl": "https://shop.yellowsubmarine.co.jp/products/detail/97828",
-      "pageUrl": "https://bodoge-db.com/#game-35"
+      "pageUrl": "https://bodoge-db.com/#game-37"
     },
     {
       "title": "禁足地",
@@ -786,7 +827,7 @@
       "needsCheck": false,
       "sourceName": "すごろくや公式",
       "sourceUrl": "https://sugorokuya.jp/events/92/1",
-      "pageUrl": "https://bodoge-db.com/#game-36"
+      "pageUrl": "https://bodoge-db.com/#game-38"
     },
     {
       "title": "YAMI",
@@ -849,7 +890,7 @@
       "needsCheck": true,
       "sourceName": "ORICON NEWS",
       "sourceUrl": "https://www.oricon.co.jp/article/3430146",
-      "pageUrl": "https://bodoge-db.com/#game-39"
+      "pageUrl": "https://bodoge-db.com/#game-41"
     },
     {
       "title": "SETI：地球外知的生命体探査",
@@ -869,7 +910,7 @@
       "needsCheck": true,
       "sourceName": "HLJ.co.jp",
       "sourceUrl": "https://www.hlj.co.jp/product/HBJ02793",
-      "pageUrl": "https://bodoge-db.com/#game-40"
+      "pageUrl": "https://bodoge-db.com/#game-42"
     },
     {
       "title": "指輪物語 二つの塔：トリックテイキングゲーム",
@@ -930,7 +971,7 @@
       "needsCheck": true,
       "sourceName": "MARU. Game Design 公式ショップ",
       "sourceUrl": "https://marugame.base.shop/items/165697304",
-      "pageUrl": "https://bodoge-db.com/#game-43"
+      "pageUrl": "https://bodoge-db.com/#game-45"
     },
     {
       "title": "スペースラボ",
@@ -1014,7 +1055,7 @@
       "needsCheck": false,
       "sourceName": "PHD Games",
       "sourceUrl": "https://www.phdgames.com/2026/10/27/psi-november-25-releases/",
-      "pageUrl": "https://bodoge-db.com/#game-47"
+      "pageUrl": "https://bodoge-db.com/#game-49"
     },
     {
       "title": "Prague Unseen",
@@ -1055,7 +1096,7 @@
       "needsCheck": false,
       "sourceName": "Mighty Boards公式",
       "sourceUrl": "https://mighty-boards.com/6-yotei-retail.html",
-      "pageUrl": "https://bodoge-db.com/#game-49"
+      "pageUrl": "https://bodoge-db.com/#game-51"
     },
     {
       "title": "インポスターパーティー（第二版）",
@@ -1075,7 +1116,7 @@
       "needsCheck": false,
       "sourceName": "ボドゲ発売日ナビ",
       "sourceUrl": "https://boardgame-jp.com/inposter-party/",
-      "pageUrl": "https://bodoge-db.com/#game-50"
+      "pageUrl": "https://bodoge-db.com/#game-52"
     },
     {
       "title": "お前、もしかしてロケット団？",
@@ -1095,7 +1136,7 @@
       "needsCheck": false,
       "sourceName": "電ファミニコゲーマー",
       "sourceUrl": "https://news.denfaminicogamer.jp/news/2611123i",
-      "pageUrl": "https://bodoge-db.com/#game-51"
+      "pageUrl": "https://bodoge-db.com/#game-53"
     },
     {
       "title": "テサウロス",
@@ -1116,7 +1157,7 @@
       "needsCheck": false,
       "sourceName": "テンデイズゲームズ公式ショップ",
       "sourceUrl": "https://tendaysgames.shop/?pid=194099777",
-      "pageUrl": "https://bodoge-db.com/#game-52"
+      "pageUrl": "https://bodoge-db.com/#game-54"
     },
     {
       "title": "ファイナルファンタジーVII 神羅ビルを登れ",
@@ -1136,7 +1177,7 @@
       "needsCheck": false,
       "sourceName": "マピオン",
       "sourceUrl": "https://www.mapion.co.jp/news/release/000000338.000128734-all/",
-      "pageUrl": "https://bodoge-db.com/#game-53"
+      "pageUrl": "https://bodoge-db.com/#game-55"
     },
     {
       "title": "ど平民",
@@ -1157,7 +1198,7 @@
       "needsCheck": false,
       "sourceName": "PR TIMES（クリーク・アンド・リバー社プレスリリース）",
       "sourceUrl": "https://prtimes.jp/main/html/rd/p/000005212.000003670.html",
-      "pageUrl": "https://bodoge-db.com/#game-54"
+      "pageUrl": "https://bodoge-db.com/#game-56"
     },
     {
       "title": "ワイン＆チーズ 日本語版",
@@ -1177,7 +1218,7 @@
       "needsCheck": false,
       "sourceName": "ヨドバシ",
       "sourceUrl": "https://www.yodobashi.com/product/100000001010253187/",
-      "pageUrl": "https://bodoge-db.com/#game-55"
+      "pageUrl": "https://bodoge-db.com/#game-57"
     },
     {
       "title": "ハーモニーズ：クレッシェンド 日本語版",
@@ -1197,7 +1238,7 @@
       "needsCheck": false,
       "sourceName": "ビックカメラ通販｜JRE MALL",
       "sourceUrl": "https://shopping.jreast.co.jp/products/detail/s248/s248-3558387009491",
-      "pageUrl": "https://bodoge-db.com/#game-56"
+      "pageUrl": "https://bodoge-db.com/#game-58"
     },
     {
       "title": "Entropy",
@@ -1219,7 +1260,7 @@
       "needsCheck": false,
       "sourceName": "Orcs Nest",
       "sourceUrl": "https://www.orcsnest.com/blurber.asp?title=Entropy",
-      "pageUrl": "https://bodoge-db.com/#game-57"
+      "pageUrl": "https://bodoge-db.com/#game-59"
     },
     {
       "title": "Medico",
@@ -1241,13 +1282,13 @@
       "needsCheck": false,
       "sourceName": "Pegasus Spiele公式",
       "sourceUrl": "https://news.pegasus.de/en/medico-en/",
-      "pageUrl": "https://bodoge-db.com/#game-58"
+      "pageUrl": "https://bodoge-db.com/#game-60"
     },
     {
       "title": "Windmill Valley: Duel",
       "originalTitle": "Windmill Valley: Duel",
       "releaseDate": "2026-10-26",
-      "releaseText": "2026年Q4予定（米国小売は12月見込み・要確認）",
+      "releaseText": "2026年Q4（英国小売では12月28日入荷・在庫確認。米国発売日は未確認）",
       "releaseStatus": "発売済み",
       "releaseRegion": "海外発売",
       "priceText": "$40.00",
@@ -1261,7 +1302,7 @@
       "needsCheck": true,
       "sourceName": "Board&Dice公式",
       "sourceUrl": "https://boardanddice.com/windmill-valley-duel/",
-      "pageUrl": "https://bodoge-db.com/#game-59"
+      "pageUrl": "https://bodoge-db.com/#game-61"
     },
     {
       "title": "Citadels Duel",
@@ -1284,7 +1325,7 @@
       "needsCheck": false,
       "sourceName": "Z-Man Games公式",
       "sourceUrl": "https://www.zmangames.com/announcements/announcing-citadels-duel/",
-      "pageUrl": "https://bodoge-db.com/#game-60"
+      "pageUrl": "https://bodoge-db.com/#game-62"
     },
     {
       "title": "マジカルインサイダー",
@@ -1304,7 +1345,7 @@
       "needsCheck": false,
       "sourceName": "オインクゲームズ",
       "sourceUrl": "https://oinkgames.com/ja/games/analog/insider-magic/",
-      "pageUrl": "https://bodoge-db.com/#game-61"
+      "pageUrl": "https://bodoge-db.com/#game-63"
     },
     {
       "title": "Red Leaf University",
@@ -1325,7 +1366,7 @@
       "needsCheck": false,
       "sourceName": "Surfin’ Meeple Europe",
       "sourceUrl": "https://europe.surfinmeeple.com/grail-games/6532-red-leaf-university-retail-edition-fr-en-3760372237042.html",
-      "pageUrl": "https://bodoge-db.com/#game-62"
+      "pageUrl": "https://bodoge-db.com/#game-64"
     },
     {
       "title": "Queen Alice",
@@ -1345,7 +1386,7 @@
       "needsCheck": false,
       "sourceName": "Gamefound（Combo Games公式）",
       "sourceUrl": "https://gamefound.com/de/projects/combo_games/queen-alice",
-      "pageUrl": "https://bodoge-db.com/#game-63"
+      "pageUrl": "https://bodoge-db.com/#game-65"
     },
     {
       "title": "Wild World",
@@ -1366,7 +1407,7 @@
       "needsCheck": false,
       "sourceName": "The Opinionated Gamers",
       "sourceUrl": "https://opinionatedgamers.com/2026/10/24/dale-yu-review-of-wild-world/",
-      "pageUrl": "https://bodoge-db.com/#game-64"
+      "pageUrl": "https://bodoge-db.com/#game-66"
     },
     {
       "title": "百択島サバイバルクラフト",
@@ -1387,7 +1428,7 @@
       "needsCheck": false,
       "sourceName": "ゲームマーケット公式",
       "sourceUrl": "https://gamemarket.jp/game/189120",
-      "pageUrl": "https://bodoge-db.com/#game-65"
+      "pageUrl": "https://bodoge-db.com/#game-67"
     },
     {
       "title": "ドナウのしずく",
@@ -1408,7 +1449,7 @@
       "needsCheck": false,
       "sourceName": "Head Quarter Games公式",
       "sourceUrl": "https://hqgamesjp.com/blog",
-      "pageUrl": "https://bodoge-db.com/#game-66"
+      "pageUrl": "https://bodoge-db.com/#game-68"
     },
     {
       "title": "DUAL LIFE",
@@ -1428,7 +1469,7 @@
       "needsCheck": false,
       "sourceName": "ゲームマーケット公式",
       "sourceUrl": "https://gamemarket.jp/game/188778",
-      "pageUrl": "https://bodoge-db.com/#game-67"
+      "pageUrl": "https://bodoge-db.com/#game-69"
     },
     {
       "title": "ぼくをあててね",
@@ -1448,7 +1489,7 @@
       "needsCheck": false,
       "sourceName": "ゲームマーケット公式",
       "sourceUrl": "https://gamemarket.jp/game/189052",
-      "pageUrl": "https://bodoge-db.com/#game-68"
+      "pageUrl": "https://bodoge-db.com/#game-70"
     },
     {
       "title": "Greylune",
@@ -1468,7 +1509,7 @@
       "needsCheck": false,
       "sourceName": "Board Game Archive",
       "sourceUrl": "https://boardgamearchive.com/games/greylune-board-game/",
-      "pageUrl": "https://bodoge-db.com/#game-69"
+      "pageUrl": "https://bodoge-db.com/#game-71"
     },
     {
       "title": "Braided Skies",
@@ -1489,7 +1530,7 @@
       "needsCheck": false,
       "sourceName": "Stonemaier Games公式ストア",
       "sourceUrl": "https://store.stonemaiergames.com",
-      "pageUrl": "https://bodoge-db.com/#game-70"
+      "pageUrl": "https://bodoge-db.com/#game-72"
     },
     {
       "title": "Undaunted 2200: Revolution",
@@ -1510,7 +1551,7 @@
       "needsCheck": false,
       "sourceName": "Around the Table Game Pub",
       "sourceUrl": "https://www.attgamepub.com/product/undaunted-2200-revolution/",
-      "pageUrl": "https://bodoge-db.com/#game-71"
+      "pageUrl": "https://bodoge-db.com/#game-73"
     },
     {
       "title": "Fame & Fable",
@@ -1531,7 +1572,7 @@
       "needsCheck": false,
       "sourceName": "Orcs Nest",
       "sourceUrl": "https://www.orcsnest.com/blurber.asp?title=Fame and Fable Standard Edition",
-      "pageUrl": "https://bodoge-db.com/#game-72"
+      "pageUrl": "https://bodoge-db.com/#game-74"
     },
     {
       "title": "リコール",
@@ -1551,7 +1592,7 @@
       "needsCheck": false,
       "sourceName": "オリコンニュース",
       "sourceUrl": "https://www.oricon.co.jp/article/3325426/",
-      "pageUrl": "https://bodoge-db.com/#game-73"
+      "pageUrl": "https://bodoge-db.com/#game-75"
     },
     {
       "title": "Torii Valley",
@@ -1572,7 +1613,7 @@
       "needsCheck": false,
       "sourceName": "NEOLUDIS",
       "sourceUrl": "https://neoludis.com/produit/la-vallee-des-tori/",
-      "pageUrl": "https://bodoge-db.com/#game-74"
+      "pageUrl": "https://bodoge-db.com/#game-76"
     },
     {
       "title": "キングダム・クロッシング",
@@ -1594,7 +1635,7 @@
       "needsCheck": false,
       "sourceName": "Pandasaurus Games 公式",
       "sourceUrl": "https://pandasaurusgames.com/blogs/pandasaurus-blog/kingdom-crossing-is-coming-to-the-us",
-      "pageUrl": "https://bodoge-db.com/#game-75"
+      "pageUrl": "https://bodoge-db.com/#game-77"
     },
     {
       "title": "メンネフェル",
@@ -1615,7 +1656,7 @@
       "needsCheck": false,
       "sourceName": "CMONJAPAN Official Shop",
       "sourceUrl": "https://cmonjapan.shop/en",
-      "pageUrl": "https://bodoge-db.com/#game-76"
+      "pageUrl": "https://bodoge-db.com/#game-78"
     },
     {
       "title": "エレメンティカ",
@@ -1637,7 +1678,7 @@
       "needsCheck": false,
       "sourceName": "ヨドバシ.com",
       "sourceUrl": "https://www.yodobashi.com/product/100000001009944686/",
-      "pageUrl": "https://bodoge-db.com/#game-77"
+      "pageUrl": "https://bodoge-db.com/#game-79"
     },
     {
       "title": "Clash of Clans: The Epic Raid",
@@ -1658,7 +1699,7 @@
       "needsCheck": false,
       "sourceName": "Olympic Cards and Comics",
       "sourceUrl": "https://olympiccardsandcomics.com/2026/06/10/new-releases-6-10-2026/",
-      "pageUrl": "https://bodoge-db.com/#game-78"
+      "pageUrl": "https://bodoge-db.com/#game-80"
     },
     {
       "title": "ボヘミアンズ ～流浪する魂～",
@@ -1680,7 +1721,7 @@
       "needsCheck": false,
       "sourceName": "CMONJAPAN Official Shop",
       "sourceUrl": "https://cmonjapan.shop/en",
-      "pageUrl": "https://bodoge-db.com/#game-79"
+      "pageUrl": "https://bodoge-db.com/#game-81"
     },
     {
       "title": "ゲームメーカーズ",
@@ -1701,7 +1742,7 @@
       "needsCheck": true,
       "sourceName": "ボドファン（日本語版クラウドファンディング）",
       "sourceUrl": "https://bodofun.hoobby.net/projects/the-game-makers/rewards/65959",
-      "pageUrl": "https://bodoge-db.com/#game-80"
+      "pageUrl": "https://bodoge-db.com/#game-82"
     },
     {
       "title": "ザ・グレート・ライブラリー",
@@ -1722,7 +1763,7 @@
       "needsCheck": true,
       "sourceName": "Meeple Mountain",
       "sourceUrl": "https://www.meeplemountain.com/reviews/the-great-library/",
-      "pageUrl": "https://bodoge-db.com/#game-81"
+      "pageUrl": "https://bodoge-db.com/#game-83"
     },
     {
       "title": "The Danes",
@@ -1744,7 +1785,7 @@
       "needsCheck": true,
       "sourceName": "ボドゲ発売日ナビ",
       "sourceUrl": "https://boardgame-jp.com/the-danes/",
-      "pageUrl": "https://bodoge-db.com/#game-82"
+      "pageUrl": "https://bodoge-db.com/#game-84"
     },
     {
       "title": "こちら異世界転生局",
@@ -1764,7 +1805,7 @@
       "needsCheck": true,
       "sourceName": "ゲームマーケット公式サイト（六角えんぴつ出展掲載）",
       "sourceUrl": "https://gamemarket.jp/game/178964",
-      "pageUrl": "https://bodoge-db.com/#game-83"
+      "pageUrl": "https://bodoge-db.com/#game-85"
     },
     {
       "title": "Drillers",
@@ -1784,7 +1825,7 @@
       "needsCheck": false,
       "sourceName": "Czech Games Edition公式",
       "sourceUrl": "https://www.czechgames.com/news/the-wait-is-over-our-spring-lineup-has-arrived",
-      "pageUrl": "https://bodoge-db.com/#game-84"
+      "pageUrl": "https://bodoge-db.com/#game-86"
     },
     {
       "title": "Níjar",
@@ -1805,7 +1846,7 @@
       "needsCheck": false,
       "sourceName": "Devir公式",
       "sourceUrl": "https://devirgames.com/nijar",
-      "pageUrl": "https://bodoge-db.com/#game-85"
+      "pageUrl": "https://bodoge-db.com/#game-87"
     },
     {
       "title": "Shugendo",
@@ -1826,7 +1867,7 @@
       "needsCheck": false,
       "sourceName": "Devir公式",
       "sourceUrl": "https://devirgames.com/shugendo-harmony-and-development-in-the-heart-of-the-forest",
-      "pageUrl": "https://bodoge-db.com/#game-86"
+      "pageUrl": "https://bodoge-db.com/#game-88"
     },
     {
       "title": "Rival Seas",
@@ -1846,7 +1887,7 @@
       "needsCheck": true,
       "sourceName": "CrowdFinder",
       "sourceUrl": "https://www.crowdfinder.be/en/product/rival-seas-nl-en",
-      "pageUrl": "https://bodoge-db.com/#game-87"
+      "pageUrl": "https://bodoge-db.com/#game-89"
     },
     {
       "title": "Ringyō（林業）",
@@ -1867,7 +1908,7 @@
       "needsCheck": true,
       "sourceName": "Paverson Games",
       "sourceUrl": "https://paversongames.com/en-ca/blogs/news/here-grows-ringyo",
-      "pageUrl": "https://bodoge-db.com/#game-88"
+      "pageUrl": "https://bodoge-db.com/#game-90"
     },
     {
       "title": "大名（仮）",
@@ -1887,7 +1928,7 @@
       "needsCheck": false,
       "sourceName": "ホビージャパン ANALOG GAME INDEX 製品発売予定スケジュール",
       "sourceUrl": "https://hobbyjapan.games/release/",
-      "pageUrl": "https://bodoge-db.com/#game-89"
+      "pageUrl": "https://bodoge-db.com/#game-91"
     },
     {
       "title": "サン・ドニ（仮）",
@@ -1907,7 +1948,7 @@
       "needsCheck": false,
       "sourceName": "ホビージャパン ANALOG GAME INDEX 製品発売予定スケジュール",
       "sourceUrl": "https://hobbyjapan.games/release/",
-      "pageUrl": "https://bodoge-db.com/#game-90"
+      "pageUrl": "https://bodoge-db.com/#game-92"
     },
     {
       "title": "マルコポーロ デラックスマスターセット",
@@ -1927,7 +1968,7 @@
       "needsCheck": true,
       "sourceName": "Board&Dice（Gamefound公式コメント）",
       "sourceUrl": "https://gamefound.com/en/projects/board-and-dice/marco-polo-deluxe-master-set/comments?commentId=3057370",
-      "pageUrl": "https://bodoge-db.com/#game-91"
+      "pageUrl": "https://bodoge-db.com/#game-93"
     },
     {
       "title": "ロンドンネクロポリスレイルウェイ",
@@ -1948,7 +1989,7 @@
       "needsCheck": true,
       "sourceName": "サニーバード公式カタログ2024",
       "sourceUrl": "https://sunny-bird.com/sbsys/wp-content/themes/sunnybird/assets/img/catalog/catalog_2024.pdf",
-      "pageUrl": "https://bodoge-db.com/#game-92"
+      "pageUrl": "https://bodoge-db.com/#game-94"
     },
     {
       "title": "フリップトゥーン",
@@ -1969,7 +2010,7 @@
       "needsCheck": true,
       "sourceName": "JELLY JELLY CAFE 公式ゲームページ",
       "sourceUrl": "https://jellyjellycafe.com/games/fliptoons",
-      "pageUrl": "https://bodoge-db.com/#game-93"
+      "pageUrl": "https://bodoge-db.com/#game-95"
     },
     {
       "title": "Timespan",
@@ -1990,7 +2031,7 @@
       "needsCheck": true,
       "sourceName": "IPA Gameshop",
       "sourceUrl": "https://ipa-gameshop.com/en/expert-games/2995-5120-timespan.html",
-      "pageUrl": "https://bodoge-db.com/#game-94"
+      "pageUrl": "https://bodoge-db.com/#game-96"
     },
     {
       "title": "Slay the Spire - Downfall ボードゲーム 日本語版",
@@ -2010,7 +2051,7 @@
       "needsCheck": false,
       "sourceName": "マピオンニュース",
       "sourceUrl": "https://www.mapion.co.jp/news/release/000000003.000114780-all/",
-      "pageUrl": "https://bodoge-db.com/#game-95"
+      "pageUrl": "https://bodoge-db.com/#game-97"
     },
     {
       "title": "クロノロジック：バビロン 2500",
@@ -2030,7 +2071,7 @@
       "needsCheck": true,
       "sourceName": "ボドゲ発売日ナビ（ボードゲーム改良工房）",
       "sourceUrl": "https://boardgame-jp.com/kronologic-babylon-2500/",
-      "pageUrl": "https://bodoge-db.com/#game-96"
+      "pageUrl": "https://bodoge-db.com/#game-98"
     },
     {
       "title": "ナイト・アット・ザ・ズー",
@@ -2050,7 +2091,7 @@
       "needsCheck": true,
       "sourceName": "BROAD｜ボードゲームマガジン",
       "sourceUrl": "https://broad.tokyo/news/51947",
-      "pageUrl": "https://bodoge-db.com/#game-97"
+      "pageUrl": "https://bodoge-db.com/#game-99"
     },
     {
       "title": "クォルク",
@@ -2069,15 +2110,15 @@
       ],
       "designer": "Birger Norup",
       "needsCheck": false,
-      "sourceName": "ホビージャパン公式発表（4Gamer）",
-      "sourceUrl": "https://www.4gamer.net/games/138/G013817/20261126057/",
-      "pageUrl": "https://bodoge-db.com/#game-98"
+      "sourceName": "Tabletop Cyclone",
+      "sourceUrl": "https://tabletopcyclone.com/en/articles/qork/",
+      "pageUrl": "https://bodoge-db.com/#game-100"
     },
     {
       "title": "ホットストリーク",
       "originalTitle": "Hot Streak",
       "releaseDate": null,
-      "releaseText": "2026年12月上旬（再販）",
+      "releaseText": "2026年12月（再販・再入荷）",
       "releaseStatus": "発売時期のみ・未定",
       "releaseRegion": "日本発売",
       "priceText": "6,600円",
@@ -2090,9 +2131,9 @@
       ],
       "designer": "Jon Perry",
       "needsCheck": true,
-      "sourceName": "イエローサブマリン",
-      "sourceUrl": "https://shop.yellowsubmarine.co.jp/products/detail/97273",
-      "pageUrl": "https://bodoge-db.com/#game-99"
+      "sourceName": "数寄ゲームズ公式ショップ",
+      "sourceUrl": "https://sukigames.thebase.in/items/144970843",
+      "pageUrl": "https://bodoge-db.com/#game-101"
     },
     {
       "title": "ザ・ゲーム 第2版",
@@ -2113,47 +2154,6 @@
       "needsCheck": true,
       "sourceName": "ホビーステーション",
       "sourceUrl": "https://store.shopping.yahoo.co.jp/hbst-store/b5dcc1a2a5a.html",
-      "pageUrl": "https://bodoge-db.com/#game-100"
-    },
-    {
-      "title": "キャントウィン",
-      "originalTitle": "Can't Win",
-      "releaseDate": null,
-      "releaseText": "2026年12月（再販）",
-      "releaseStatus": "発売時期のみ・未定",
-      "releaseRegion": "日本発売",
-      "priceText": "2,750円",
-      "publisher": "Engames",
-      "players": "3〜4人",
-      "playTime": "30〜45分",
-      "genres": [
-        "トリックテイキング"
-      ],
-      "designer": "新澤大樹",
-      "needsCheck": true,
-      "sourceName": "スキゲームズ",
-      "sourceUrl": "https://sukigames.thebase.in/items/149183661",
-      "pageUrl": "https://bodoge-db.com/#game-101"
-    },
-    {
-      "title": "ボムバスターズ プロキット",
-      "originalTitle": "Bomb Busters: The Pro Kit",
-      "releaseDate": null,
-      "releaseText": "2026年12月",
-      "releaseStatus": "発売時期のみ・未定",
-      "releaseRegion": "日本発売",
-      "priceText": null,
-      "publisher": "Engames",
-      "players": "2〜5人",
-      "playTime": "20〜30分",
-      "genres": [
-        "協力",
-        "拡張"
-      ],
-      "designer": "林尚志",
-      "needsCheck": true,
-      "sourceName": "ゲームマーケット公式",
-      "sourceUrl": "https://gamemarket.jp/game/189400",
       "pageUrl": "https://bodoge-db.com/#game-102"
     },
     {
@@ -2335,7 +2335,7 @@
         "拡大再生産"
       ],
       "designer": "Dávid Turczi",
-      "needsCheck": false,
+      "needsCheck": true,
       "sourceName": "テンデイズゲームズ",
       "sourceUrl": "https://tendaysgames.shop/?pid=195279390",
       "pageUrl": "https://bodoge-db.com/#game-111"
@@ -3312,7 +3312,7 @@
       "title": "The Mix",
       "originalTitle": "The Mix",
       "releaseDate": null,
-      "releaseText": "2026年10月 SPIEL Essen 2026で販売（海外）",
+      "releaseText": "2026年10月22〜25日 SPIEL Essen 2026で販売（海外。一般流通・支援者配送は継続中）",
       "releaseStatus": "発売時期のみ・未定",
       "releaseRegion": "海外発売",
       "priceText": "90ユーロ（Premium Edition、Essen販売価格）",
@@ -3326,8 +3326,8 @@
       ],
       "designer": "Guillaume Boudreau",
       "needsCheck": true,
-      "sourceName": "Hugendubel Fachinformationen",
-      "sourceUrl": "https://www.hugendubel.info/detail/ISBN-4010168301648/Singer-Markus/The-Mix",
+      "sourceName": "Ruse Games公式",
+      "sourceUrl": "https://ruse.games/essen-spiel-2026/",
       "pageUrl": "https://bodoge-db.com/#game-157"
     },
     {
@@ -4805,7 +4805,7 @@
         "タイル配置"
       ],
       "designer": "Aske Christiansen",
-      "needsCheck": false,
+      "needsCheck": true,
       "sourceName": "Backseat Gamer",
       "sourceUrl": "https://www.backseatgamer.com/news/living-forest-returns-kennerspiel-winner-gets-a-2nd-edition",
       "pageUrl": "https://bodoge-db.com/#game-225"
@@ -5203,7 +5203,7 @@
       "title": "Western Legends Stories",
       "originalTitle": "Western Legends Stories",
       "releaseDate": null,
-      "releaseText": "2026年10月エッセンで初披露、一般発売は支援者配送後予定",
+      "releaseText": "2026年10月エッセンで初披露・限定販売、一般発売は支援者配送完了後（2026年12月17日時点でも配送継続中）",
       "releaseStatus": "発売時期のみ・未定",
       "releaseRegion": "海外発売",
       "priceText": "$75（Retail Pledge）／$120（Deluxe Pledge）",
@@ -5217,8 +5217,8 @@
       ],
       "designer": "Hervé Lemaître",
       "needsCheck": true,
-      "sourceName": "IPA Game Shop",
-      "sourceUrl": "https://us.ipa-gameshop.com/saddle-up-for-essen-spiel-a-first-look-at-western-legends-stories.htm",
+      "sourceName": "Kolossal Games公式（Kickstarter更新）",
+      "sourceUrl": "https://www.kickstarter.com/projects/kolossalgames/western-legends-stories/posts",
       "pageUrl": "https://bodoge-db.com/#game-244"
     },
     {
@@ -5943,9 +5943,9 @@
         "レース"
       ],
       "designer": "Reiner Knizia",
-      "needsCheck": false,
+      "needsCheck": true,
       "sourceName": "BROAD｜ボードゲームマガジン",
-      "sourceUrl": "https://broad.tokyo/newgames/%e3%82%b5%e3%83%bc%e3%82%ab%e3%82%b9%e3%83%bb%e3%83%9e%e3%82%ad%e3%82%b7%e3%83%9e%e3%82%b9",
+      "sourceUrl": "https://broad.tokyo/newgames/%e3%82%b5%e3%83%bc%e3%82%ab%e3%82%b9%e3%83%bb%e3%83%9e%e3%82%ad%e3%83%9e%e3%82%b9",
       "pageUrl": "https://bodoge-db.com/#game-278"
     },
     {
