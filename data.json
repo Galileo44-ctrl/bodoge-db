@@ -4,7 +4,7 @@
   "url": "https://bodoge-db.com/",
   "calendarUrl": "https://bodoge-db.com/releases.ics",
   "language": "ja",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "count": 303,
   "notes": [
     "needsCheck=true は情報源間で記載が異なる、または未確定の項目を含むタイトル。購入・引用前に sourceUrl 先で最新情報を確認すること。",
@@ -558,7 +558,7 @@
       "needsCheck": false,
       "sourceName": "Saashi & Saashi公式",
       "sourceUrl": "https://saashiandsaashi.com/ja/products/rp_newdestinations",
-      "pageUrl": "https://bodoge-db.com/#game-25"
+      "pageUrl": "https://bodoge-db.com/games/railway-porters-new-destinations/"
     },
     {
       "title": "フォッシリウム",
@@ -661,7 +661,7 @@
       "needsCheck": false,
       "sourceName": "ジーピー公式プレスリリース（PR TIMES）",
       "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000082.000051468.html",
-      "pageUrl": "https://bodoge-db.com/#game-30"
+      "pageUrl": "https://bodoge-db.com/games/ubongo-hello-kitty/"
     },
     {
       "title": "カタン 航海者5-6人拡張版",
