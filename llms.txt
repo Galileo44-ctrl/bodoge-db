@@ -1,6 +1,6 @@
 # ボードゲーム新作データベース
 
-> 国内外のボードゲーム新作・発売予定を、発売日・価格・出版元・人数・プレイ時間・ジャンル・デザイナーの統一形式でまとめた一覧。全319タイトル、毎日更新（最終更新：2026-12-30）。各タイトルに公式・小売の情報源リンク付き。「要確認」は情報源間で記載が異なる、または未確定の項目への印。
+> 国内外のボードゲーム新作・発売予定を、発売日・価格・出版元・人数・プレイ時間・ジャンル・デザイナーの統一形式でまとめた一覧。全319タイトル、毎日更新（最終更新：2026-12-31）。各タイトルに公式・小売の情報源リンク付き。「要確認」は情報源間で記載が異なる、または未確定の項目への印。
 
 ## データ
 
@@ -32,6 +32,8 @@
 - [Drops of Evil](https://bodoge-db.com/games/drops-of-evil/): 発売日 2027-01-15、価格 €55、出版元 Horrible Guild
 - [タイドワード](https://bodoge-db.com/games/tideward/): 発売日 2027-01-16、価格 $39.99、出版元 Avalon Hill / Hasbro
 - [ダークダンジョン](https://bodoge-db.com/games/advanced-fighting-fantasy-dark-dungeons-the-boardgame/): 発売日 2027-01-16、価格 5,940円（税込）、出版元 グループSNE
+- [卓上探偵団DUO 密室のサナトリウム](https://bodoge-db.com/games/duo/): 発売日 2027-01-16、価格 2,970円（税込）、出版元 グループSNE
+- [エクストリームス・オンリー](https://bodoge-db.com/games/extremes-only/): 発売日 2027-01-22、価格 3,960円（税込）、出版元 アークライト
 - [ヴォイニッチ・パズル ～古文書の秘密～](https://bodoge-db.com/games/the-voynich-puzzle/): 発売日 2027-01-25、価格 9,900円（税込）、出版元 CMONジャパン
 - [ワンダーランド・ウォー：デュエル](https://bodoge-db.com/games/wonderland-s-war-duel/): 発売日 2027-01-27、価格 $59.99、出版元 Druid City Games
 - [イーオンズ・エンド拡張 荒野へ](https://bodoge-db.com/games/aeons-end-into-the-wild/): 発売日 2027-01-29、価格 2,750円（税込）、出版元 アークライト

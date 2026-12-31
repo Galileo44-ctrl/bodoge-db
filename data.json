@@ -4,7 +4,7 @@
   "url": "https://bodoge-db.com/",
   "calendarUrl": "https://bodoge-db.com/releases.ics",
   "language": "ja",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "count": 319,
   "notes": [
     "needsCheck=true は情報源間で記載が異なる、または未確定の項目を含むタイトル。購入・引用前に sourceUrl 先で最新情報を確認すること。",
@@ -116,7 +116,7 @@
       "needsCheck": false,
       "sourceName": "BROAD｜ボードゲームマガジン",
       "sourceUrl": "https://broad.tokyo/newgames/%e3%82%b5%e3%83%bc%e3%82%ab%e3%82%b9%e3%83%bb%e3%83%9e%e3%82%ad%e3%82%b7%e3%83%9e%e3%82%b9",
-      "pageUrl": "https://bodoge-db.com/#game-4"
+      "pageUrl": "https://bodoge-db.com/games/duo/"
     },
     {
       "title": "Chimerium",
@@ -159,7 +159,7 @@
       "needsCheck": false,
       "sourceName": "アークライトゲームズ公式",
       "sourceUrl": "https://arclightgames.jp/product/628qwm/",
-      "pageUrl": "https://bodoge-db.com/#game-6"
+      "pageUrl": "https://bodoge-db.com/games/extremes-only/"
     },
     {
       "title": "ヴォイニッチ・パズル ～古文書の秘密～",
