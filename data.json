@@ -4,7 +4,7 @@
   "url": "https://bodoge-db.com/",
   "calendarUrl": "https://bodoge-db.com/releases.ics",
   "language": "ja",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "count": 327,
   "notes": [
     "needsCheck=true は情報源間で記載が異なる、または未確定の項目を含むタイトル。購入・引用前に sourceUrl 先で最新情報を確認すること。",
@@ -13,26 +13,6 @@
     "各ゲームタイトルは権利者の商標・作品名。本サイトは非公式であり、権利者とは関係ありません。"
   ],
   "games": [
-    {
-      "title": "Zoo Vadis",
-      "originalTitle": "Zoo Vadis",
-      "releaseDate": "2026-12-31",
-      "releaseText": "2026年12月31日（米国小売）",
-      "releaseStatus": "発売予定（日付確定）",
-      "releaseRegion": "海外発売",
-      "priceText": "$55.00",
-      "publisher": "Allplay",
-      "players": "3～7人",
-      "playTime": "30分",
-      "genres": [
-        "交渉"
-      ],
-      "designer": "Reiner Knizia",
-      "needsCheck": false,
-      "sourceName": "ICv2",
-      "sourceUrl": "https://icv2.com/print/article/63785",
-      "pageUrl": "https://bodoge-db.com/games/zoo-vadis/"
-    },
     {
       "title": "Drops of Evil",
       "originalTitle": "Drops of Evil",
@@ -138,7 +118,7 @@
       "needsCheck": false,
       "sourceName": "ICv2",
       "sourceUrl": "https://icv2.com/articles/news/view/62813/save-magic-threats-industrialization-chimerium",
-      "pageUrl": "https://bodoge-db.com/#game-5"
+      "pageUrl": "https://bodoge-db.com/#game-4"
     },
     {
       "title": "エクストリームス・オンリー",
@@ -200,7 +180,7 @@
       "needsCheck": false,
       "sourceName": "CMONJAPAN Official Shop",
       "sourceUrl": "https://cmonjapan.shop/en",
-      "pageUrl": "https://bodoge-db.com/#game-8"
+      "pageUrl": "https://bodoge-db.com/#game-7"
     },
     {
       "title": "ワンダーランド・ウォー：デュエル",
@@ -241,7 +221,7 @@
       "needsCheck": true,
       "sourceName": "ICv2",
       "sourceUrl": "https://icv2.com/articles/news/view/64008/ranma-1-2-the-board-game-heads-retail",
-      "pageUrl": "https://bodoge-db.com/#game-10"
+      "pageUrl": "https://bodoge-db.com/#game-9"
     },
     {
       "title": "ファンタジータイルズ",
@@ -261,7 +241,7 @@
       "needsCheck": false,
       "sourceName": "Backseat Gamer",
       "sourceUrl": "https://www.backseatgamer.com/news/fantasy-tiles-play-azul-studios-next-game-on-bga-first",
-      "pageUrl": "https://bodoge-db.com/#game-11"
+      "pageUrl": "https://bodoge-db.com/#game-10"
     },
     {
       "title": "イーオンズ・エンド拡張 荒野へ",
@@ -432,7 +412,7 @@
       "needsCheck": false,
       "sourceName": "Essential Japan",
       "sourceUrl": "https://essential-japan.com/news/square-enix-reveals-new-official-final-fantasy-chocobo-board-game-ahead-of-2027-release/",
-      "pageUrl": "https://bodoge-db.com/#game-19"
+      "pageUrl": "https://bodoge-db.com/#game-18"
     },
     {
       "title": "Gather: An Everdell Card Game",
@@ -454,7 +434,7 @@
       "needsCheck": false,
       "sourceName": "PHD Games",
       "sourceUrl": "https://www.phdgames.com/2026/11/25/everdell-journeys-gather-tycoon-games/",
-      "pageUrl": "https://bodoge-db.com/#game-20"
+      "pageUrl": "https://bodoge-db.com/#game-19"
     },
     {
       "title": "Mage Knight: Emergence – The Portal to Power",
@@ -475,7 +455,27 @@
       "needsCheck": false,
       "sourceName": "Gamers Guild",
       "sourceUrl": "https://www.gamersguildusa.com/collections/solo-games?filter.p.m.custom.maximum_player_count=2&page=1",
-      "pageUrl": "https://bodoge-db.com/#game-21"
+      "pageUrl": "https://bodoge-db.com/#game-20"
+    },
+    {
+      "title": "Zoo Vadis",
+      "originalTitle": "Zoo Vadis",
+      "releaseDate": "2026-12-31",
+      "releaseText": "2026年12月31日（米国小売）",
+      "releaseStatus": "発売済み",
+      "releaseRegion": "海外発売",
+      "priceText": "$55.00",
+      "publisher": "Allplay",
+      "players": "3～7人",
+      "playTime": "30分",
+      "genres": [
+        "交渉"
+      ],
+      "designer": "Reiner Knizia",
+      "needsCheck": false,
+      "sourceName": "ICv2",
+      "sourceUrl": "https://icv2.com/print/article/63785",
+      "pageUrl": "https://bodoge-db.com/games/zoo-vadis/"
     },
     {
       "title": "ゴールデンカムイ ヒグマのスープ",
