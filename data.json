@@ -4,7 +4,7 @@
   "url": "https://bodoge-db.com/",
   "calendarUrl": "https://bodoge-db.com/releases.ics",
   "language": "ja",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "count": 337,
   "notes": [
     "needsCheck=true は情報源間で記載が異なる、または未確定の項目を含むタイトル。購入・引用前に sourceUrl 先で最新情報を確認すること。",
@@ -180,7 +180,7 @@
       "needsCheck": false,
       "sourceName": "CMONJAPAN公式Bluesky",
       "sourceUrl": "https://bsky.app/profile/cmonjapan.bsky.social/post/3n5cledqozq2n",
-      "pageUrl": "https://bodoge-db.com/#game-7"
+      "pageUrl": "https://bodoge-db.com/games/the-hobbit-there-and-back-again/"
     },
     {
       "title": "ワンダーランド・ウォー：デュエル",
@@ -241,7 +241,7 @@
       "needsCheck": false,
       "sourceName": "Backseat Gamer",
       "sourceUrl": "https://www.backseatgamer.com/news/fantasy-tiles-play-azul-studios-next-game-on-bga-first",
-      "pageUrl": "https://bodoge-db.com/#game-10"
+      "pageUrl": "https://bodoge-db.com/games/fantasy-tiles/"
     },
     {
       "title": "イーオンズ・エンド拡張 荒野へ",
